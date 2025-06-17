@@ -35,6 +35,8 @@ You will find most of the BOM here. I will add more when I can. You are probably
   [Amazon Link](https://www.amazon.com/dp/B01DT827IC?ref=ppx_yo2ov_dt_b_fed_asin_title)
 - **Prototype Boards ElectroCookie**  
   [Amazon Link](https://www.amazon.com/dp/B07ZYNWJ1S?ref=ppx_yo2ov_dt_b_fed_asin_title)
+  - 1 3x7cm prototype board for the power input and 12v to 3.3v conversion
+  - 1 Fuse holder and 2 amp fuse (2 amps seems to be holding up fine with the default brightness and motor pwm settings)
 - **USB-C Breakout Board**  
   [Amazon Link](https://www.amazon.com/dp/B0CB2VFJ54?ref=ppx_yo2ov_dt_b_fed_asin_title)
 - **Recomened wire for I/O 30awg FEP (including led data line), I used silicon insulated 24 and 26awg and it was a little hard to fit**  
