@@ -27,7 +27,7 @@ You will find most of the BOM here. I will add more when I can. You are probably
   [Amazon Link](https://www.amazon.com/dp/B0DWWTXJBD?ref=ppx_yo2ov_dt_b_fed_asin_title)
 - **ATmega328p 3.3V 8MHz MUST BE 3.3v Logic levels, teensy IO is not 5v tolerant**  
   [Amazon Link](https://www.amazon.com/dp/B08LNBYLBT?ref=ppx_yo2ov_dt_b_fed_asin_title)
-- **Motor Drivers TB6612FNG X5 each drives 2 motors**  
+- **Motor Drivers TB6612FNG X5 each drives 2 motors, not sure about these cheep ones but have been working fine for me**  
   [Amazon Link](https://www.amazon.com/dp/B0CBLTFDZ3?ref=ppx_yo2ov_dt_b_fed_asin_title)
 - **Touch Sensor MPR121**  
   [Amazon Link](https://www.amazon.com/dp/B0DPFZ6TQV?ref=ppx_yo2ov_dt_b_fed_asin_title)
