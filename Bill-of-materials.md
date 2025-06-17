@@ -10,9 +10,9 @@ You will find most of the BOM here. I will add more when I can. You are probably
   [Amazon Link](https://www.amazon.com/dp/B0BYTHZ6T2?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_4)
 - **JST-XH Connector Kit**  
   [Amazon Link](https://www.amazon.com/dp/B09ZTWCZ3K?ref=ppx_yo2ov_dt_b_fed_asin_title)
-- **JST-XH Connectors (larger sizes are hard to find, used these and removed wires)**
+- **JST-XH Connectors (larger sizes are hard to find, used these and removed wires for 10p connectors)**
 
-  [Amazon Link](https://www.amazon.com/dp/B0D3LW9B6J?ref=ppx_yo2ov_dt_b_fed_asin_title)
+  [Amazon Link](https://www.amazon.com/dp/B0DS2GHWRS?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_2&th=1)
 - **OLED 128x64**  
   [Amazon Link](https://www.amazon.com/dp/B09C5K91H7?ref=ppx_yo2ov_dt_b_fed_asin_title)
 - **Encoder Knobs**  
@@ -25,7 +25,7 @@ You will find most of the BOM here. I will add more when I can. You are probably
   [Amazon Link](https://www.amazon.com/dp/B07V3QJW1L?ref=ppx_yo2ov_dt_b_fed_asin_title)
 - **Addressable LEDs 2.7mm (cut to 20 12-pixel strips)**  
   [Amazon Link](https://www.amazon.com/dp/B0DWWTXJBD?ref=ppx_yo2ov_dt_b_fed_asin_title)
-- **ATmega328p 3.3V 8MHz**  
+- **ATmega328p 3.3V 8MHz MUST BE 3.3v Logic levels, teensy IO is not 5v tolerant**  
   [Amazon Link](https://www.amazon.com/dp/B08LNBYLBT?ref=ppx_yo2ov_dt_b_fed_asin_title)
 - **Motor Drivers TB6612FNG X5 each drives 2 motors**  
   [Amazon Link](https://www.amazon.com/dp/B0CBLTFDZ3?ref=ppx_yo2ov_dt_b_fed_asin_title)
