@@ -16,8 +16,10 @@ You will find most of the BOM here. I will add more when I can. You are probably
   [Amazon Link](https://www.amazon.com/dp/B07V3QJW1L)
 - **Addressable LEDs 2.7mm (cut to 20 12-pixel strips)**  
   [Amazon Link](https://www.amazon.com/dp/B0DWWTXJBD)
-- **ATmega328p 3.3V 8MHz MUST BE 3.3v Logic levels, teensy IO is not 5v tolerant**  
+- **Pro Micro ATmega328p 3.3V 8MHz MUST BE 3.3v Logic levels, teensy IO is not 5v tolerant**  
   [Amazon Link](https://www.amazon.com/dp/B08LNBYLBT)
+- **USB to TTL - FT232RL FTDI (i recommend this one its great) - You will need to use this for programming the Pro Micro AtMega328p, they do not have onboard usb to serial chips**  
+  [Amazon Link](https://www.amazon.com/dp/B08PK5723H)
 - **Motor Drivers TB6612FNG X5 each drives 2 motors, not sure about these cheep ones but have been working fine for me**  
   [Amazon Link](https://www.amazon.com/dp/B0CBLTFDZ3)
 - **Touch Sensor MPR121**  
