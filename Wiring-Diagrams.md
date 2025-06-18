@@ -49,3 +49,11 @@
     - Leave service slack in all wires coming off of the top plate
     - I suggest at least an extra 25cm from the edge of the top plate where you would zip tie them off.
 - Diagrams Coming soon...
+
+# Power distribution 
+**I do not currently have a diagram for power**
+- I used a 7x3cm prototype board for housing the power distribution**
+- I used 3 22 awg wires each for 12v and gnd just to be sure, but it's overkill.
+- This is a tough soldering job for as many connectors as we have here but you may want to just route the 12v to one of the motor driver rails and jump out to the next one, same goes for the 12v LEDs. The same can be done for the 3.3v. I like the central location for power but it is not necessary.
+- I highly recommend a fuse, 2a has been working fine at the default led brightness (default levels set at 5 and touch at 40, they get way way too bright) and the short bursts the fader motors need.
+- I wish I had modeled in a switch on the back, not really sure why I left this out, but feel free to add one, although embedded systems do well with sudden power loss.
