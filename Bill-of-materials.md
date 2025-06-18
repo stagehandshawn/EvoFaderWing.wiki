@@ -24,6 +24,8 @@ You will find most of the BOM here. I will add more when I can. You are probably
   [Amazon Link](https://www.amazon.com/dp/B0DPFZ6TQV)
 - **Motor Faders MF60T 5pk x2**  
   [Amazon Link](https://www.amazon.com/dp/B01DT827IC)
+- **Fader knobs - Conductive fader knobs - these have not arrived yet, for now I've been using the x32 type knobs from my X-touch but they are hard to find and/or expensive, they look like a good option, will have to modify them to fit as they are for T post like the x32 knobs**  
+[Digikey Link](https://www.digikey.com/en/products/detail/cliff-electronic-components-ltd/CP343612/22032797)
 - **Prototype Boards ElectroCookie**  
   [Amazon Link](https://www.amazon.com/dp/B07ZYNWJ1S)
   - 1 3x7cm prototype board for the power input and 12v to 3.3v conversion
