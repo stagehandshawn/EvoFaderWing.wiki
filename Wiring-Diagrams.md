@@ -28,6 +28,13 @@
 - If you experience issues with I2c you may want to connect another GND from the problem mcu directly to the I2c hub (everything will share a reference ground but more is better than too few.
 - [Encoder Slaves diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/evofaderwing_encoder_slave_wiring.png)
 
+## Faders MF60T
+- You can and I suggest you remove the plastic cover over the 4 pins opposite the motor.
+- Its a lots easier to bend the GND pin one direction and the 3.3v pin the other so you can use the solid copper non insulated wire to create a bus bar the same as you will for the keyboard matrix.
+- Use heat shrink on any exposed copper.
+- Even with the single bus bar I suggest you wire in more than one contact point to the GND and VCC, you can solder in more XH connectors into the power rails, I think I used 2 points for each bus bar.
+- [Faders MF60T diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/fader_MF60T_pinout.png)
+
 ## Keyboard matrix I2c slave and MPR121 touch sensor
 - Coming soon...
 
