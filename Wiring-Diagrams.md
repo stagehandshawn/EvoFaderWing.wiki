@@ -9,6 +9,8 @@
 - You can route wires under the prototype boards if you want, this is what I did for the standby input on the motor drivers.
 - Placement in the pictures in the guide are approximate.
 
+- [Reference picture of my build](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/00_Connections.jpg)
+
 ## Teensy 4.1 pinout table
 - [Teensy 4.1 pin assignments (ai generated from code)](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/pin_assignment.png)
 
@@ -16,6 +18,7 @@
 - The headers on the motor drivers are soldered on the top (upside-down) so I could see the silkscreen, so pay attention to the orientation especially if you have different versions.
 - Pay attention to the pins as the A and B inputs are not in the same order.
 - JST-XH connectors match the standard PCB pin spacing, but when two are placed side by side, the center pin between them becomes inaccessible.
+- The first 2 motor drivers are installed on one protoboard to leave room for a 10p XH connector for running the analog input wires from the faders to the teensy to help with installation.
 - [Motor Drivers diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/evofaderwing_motor_wiring.png)
 
 ## Encoder Slaves
@@ -24,6 +27,9 @@
 - You can place power connectors anywhere on the rail you like.
 - If you experience issues with I2c you may want to connect another GND from the problem mcu directly to the I2c hub (everything will share a reference ground but more is better than too few.
 - [Encoder Slaves diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/evofaderwing_encoder_slave_wiring.png)
+
+## Keyboard matrix I2c slave and MPR121 touch sensor
+- Coming soon...
 
 # Top plate
 **Top plate wiring considerations**
