@@ -1,7 +1,6 @@
 # Wiring diagrams (work in progress)
 
-## Component building
-**Considerations before you begin**
+## Considerations before you begin
 - Test fit all boards before soldering
 - Make sure you leave room for screwing the boards down.
 - Some of them will not have the same number of pin holes available on either side, in this case pre place the connectors and see what works best for you.
@@ -10,15 +9,15 @@
 - You can route wires under the prototype boards if you want, this is what I did for the standby input on the motor drivers.
 - Placement in the pictures in the guide are approximate.
 
-**Teensy 4.1 pinout table**
+## Teensy 4.1 pinout table
 - [Teensy 4.1 pin assignments (ai generated from code)](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/pin_assignment.png)
 
-**Motor Drivers**
+## Motor Drivers
 - The headers on the motor drivers are soldered on the top (upside-down) so I could see the silkscreen, so pay attention to the orientation especially if you have different versions.
 - Pay attention to the pins as the A and B inputs are not in the same order.
 - [Motor Drivers diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/evofaderwing_motor_wiring.png)
 
-**Encoder Slaves**
+## Encoder Slaves
 - Keep the serial Rx and TX pins available for uploading firmware and serial debugging just in case.
 - You may want to use 90 degree dupont connections for top I2c pins (A4, A5).
 - You can place power connectors anywhere on the rail you like.
