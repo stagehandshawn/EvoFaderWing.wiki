@@ -41,12 +41,18 @@ You will find most of the BOM here. I will add more when I can. You are probably
   [Amazon Link](https://www.amazon.com/Teflon-Temperature-Yellow-Colors-Magnet/dp/B08DCF269Q)
 - **Power Input 22awg - I had lying around but you could probably get away with the 26awg, always use caution when picking the correct awg**  
   [Amazon Link](https://www.amazon.com/dp/B07T4SYVYG)
-- **JST-XH Connector Kit**  
+- **JST-XH Connector Kit - Used for prototype board connections**  
   [Amazon Link](https://www.amazon.com/dp/B09ZTWCZ3K)
 - **JST-XH Connectors (larger sizes are hard to find, used these and removed wires for 10p connectors)**  
   [Amazon Link](https://www.amazon.com/dp/B0DS2GHWRS)
 - **Dupont connectors for I2c connections**  
   [Amazon Link](https://www.amazon.com/dp/B0B152WRSW)
+- **JST-SM connectors for key matrix wiring**  
+  [Amazon Link](https://www.amazon.com/dp/B07CTKD7P4)
+- **JST-PH connectors - I used these for connecting the led strips together because they are smaller, it's hard to find 3R housings by themselves but I had this kit, you may want to use JST-SM easier to find but larger**  
+  [Amazon Link](https://www.amazon.com/dp/B0D4VFXPCY)
+- **JST-XH and Dupont Crimper - Works great for JST-XH, and it's ok with Dupont**  
+  [Amazon Link](https://www.amazon.com/dp/B00YGLKBSK)
 
 ### Keyboard
 
