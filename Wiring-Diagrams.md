@@ -19,14 +19,21 @@
 - Pay attention to the pins as the A and B inputs are not in the same order.
 - JST-XH connectors match the standard PCB pin spacing, but when two are placed side by side, the center pin between them becomes inaccessible.
 - The first 2 motor drivers are installed on one protoboard to leave room for a 10p XH connector for running the analog input wires from the faders to the teensy to help with installation.
+- The board that only gets 2 motor drivers will be used for analog thru. At the bottom solder in 2 10pin XH connectors, make sure they are on the same side of the protoboard. this will make wiring much cleaner and easier. One side will route directly to the analog in pins of the teensy and the other to the touch pins on the faders.
 - [Motor Drivers diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/evofaderwing_motor_wiring.png)
 
-## Encoder Slaves
+## Encoder I2c Slaves
 - Keep the serial Rx and TX pins available for uploading firmware and serial debugging just in case.
 - You may want to use 90 degree dupont connections for top I2c pins (A4, A5).
 - You can place power connectors anywhere on the rail you like.
 - If you experience issues with I2c you may want to connect another GND from the problem mcu directly to the I2c hub (everything will share a reference ground but more is better than too few.
-- [Encoder Slaves diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/evofaderwing_encoder_slave_wiring.png)
+- [Encoder I2c Slaves diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/evofaderwing_encoder_slave_wiring.png)
+
+## Keyboard I2c slave and Touch sensor (MPR121)
+- Same as the other builds some of the connectors and wire will be close together so plan it out before soldering everything.
+- There will be a separate section for the Keyboard matrix wiring coming soon.
+- I've had good luck with the touch sensor and it will recalibrate if needed but try to keep the touch sense wires from running close to the motors if you can, but again I have yet to have an issue with touch sensing.
+- [Keyboard I2c slave and Touch Sensor diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/faderwing_keyboard_touch_wiring.png)
 
 ## Faders MF60T
 - You can and I suggest you remove the plastic cover over the 4 pins opposite the motor.
@@ -35,8 +42,6 @@
 - Even with the single bus bar I suggest you wire in more than one contact point to the GND and VCC, you can solder in more XH connectors into the power rails, I think I used 2 points for each bus bar.
 - [Faders MF60T diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/fader_MF60T_pinout.png)
 
-## Keyboard matrix I2c slave and MPR121 touch sensor
-- Coming soon...
 
 # Top plate
 **Top plate wiring considerations**
