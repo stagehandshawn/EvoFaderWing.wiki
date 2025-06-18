@@ -30,7 +30,7 @@
 
 ## Faders MF60T
 - You can and I suggest you remove the plastic cover over the 4 pins opposite the motor.
-- Its a lots easier to bend the GND pin one direction and the 3.3v pin the other so you can use the solid copper non insulated wire to create a bus bar the same as you will for the keyboard matrix.
+- Its a lot easier to bend the GND pin one direction and the 3.3v pin the other so you can use the solid copper non insulated wire to create a bus bar the same as you will for the keyboard matrix.
 - Use heat shrink on any exposed copper.
 - Even with the single bus bar I suggest you wire in more than one contact point to the GND and VCC, you can solder in more XH connectors into the power rails, I think I used 2 points for each bus bar.
 - [Faders MF60T diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/fader_MF60T_pinout.png)
