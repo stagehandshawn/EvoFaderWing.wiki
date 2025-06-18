@@ -1,8 +1,11 @@
 # Welcome to the EvoFaderWing wiki!
 
-This is a work in progress, I will be working on a build guide as I have time, below you will find the bill of materials.
+This is a work in progress, I will be working on a build guide as I have time.
 
-[[Bill of materials]]
+
+## [[Bill of materials]]
+
+## [[Wiring Diagrams]]
 
 ## Some caution to beginners that want to build this before full instructions are avaliabe
   - When the teensy 4.1 is powered externally and you want to plug in the usbc for serial output and uploading **you MUST NOT connect the power (vcc) connection on the usbc breakout board**. This can/will back-feed the usb and you will not have a good time. Common GND is critical though.
