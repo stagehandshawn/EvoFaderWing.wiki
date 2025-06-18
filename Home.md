@@ -17,6 +17,8 @@ I am not responsible for any damage that may occur from incorrect wiring.
   - Serial debugging is available by uncommenting `-DDEBUG` in the `platformio.ini`, serial debug is slow and it will cause jitter in the fader movement, the debug output will display on the OLED but it is near impossible to read, and is mainly there to report current IP.
   - Use a serial monitor for verbose output processing/setup of systems.
   - Not all debug output is enabled extremely verbose outputs have been commented out but are still available.
+  - If you have issues with saved settings in the EEPROM you can just modify the `*_EEPROM_SIGNATURE` in `EEPROM.h` and it will not read from EEPROM for those specified settings until defaults are saved.
+  - Holding down key `401` during boot should reset the network to default `DHCP=true` but I have had trouble with it not registering before, I added some time to the timeout but have not checked it yet. If you have the OLED installed it will display the current IP.
 
 ## Web GUI
   - There is a web gui available for network and system settings.
