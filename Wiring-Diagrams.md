@@ -33,7 +33,7 @@
 - Same as the other builds some of the connectors and wire will be close together so plan it out before soldering everything.
 - There will be a separate section for the Keyboard matrix wiring coming soon.
 - I've had good luck with the touch sensor and it will recalibrate if needed but try to keep the touch sense wires from running close to the motors if you can, but again I have yet to have an issue with touch sensing.
-- [Keyboard I2c slave and Touch Sensor diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/faderwing_keyboard_touch_wiring.png)
+- [Keyboard I2c slave and Touch Sensor diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/evofaderwing_keyboard_touch_wiring.png)
 
 ## Faders MF60T
 - You can and I suggest you remove the plastic cover over the 4 pins opposite the motor.
