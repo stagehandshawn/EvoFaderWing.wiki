@@ -52,7 +52,8 @@
 
 # Power distribution 
 **I do not currently have a diagram for power**
-- I used a 7x3cm prototype board for housing the power distribution**
+- The center stand offs are spaced to fit the smaller electro cookie prototype board, this was my plan originally but opted to use the below mentioned board to have some more space for connectors and a fuse, you may want to use the electro cookie board for the input and DCtoDC and opt for less connectors on the power board and just run the power to the rails and jump from there, I should have done this.
+- I used a 7x3cm prototype board for housing the power distribution
 - I used 3 22 awg wires each for 12v and gnd just to be sure, but it's overkill.
 - This is a tough soldering job for as many connectors as we have here but you may want to just route the 12v to one of the motor driver rails and jump out to the next one, same goes for the 12v LEDs. The same can be done for the 3.3v. I like the central location for power but it is not necessary.
 - I highly recommend a fuse, 2a has been working fine at the default led brightness (default levels set at 5 and touch at 40, they get way way too bright) and the short bursts the fader motors need.
