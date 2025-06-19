@@ -85,7 +85,7 @@ You will find most of the BOM here. I will add more when I can. You are probably
 
 ### Hardware
 
-- M3 screws, 6mm, 8mm and 12mm, flat or buttonhead
+- M3 screws, 6mm(stand offs), 8mm(fader mount) , 12mm(top plate) , and 25mm(encoder mount) flat or buttonhead
 - M3 heatset inserts
 
 ### Filament used ABS-GF
