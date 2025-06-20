@@ -1,17 +1,18 @@
 # Wiring diagrams (work in progress)
 
 ## Considerations before you begin
-- Test fit all boards before soldering
-- Make sure you leave room for screwing the boards down.
-- Some of them will not have the same number of pin holes available on either side, in this case pre place the connectors and see what works best for you.
-- It's a good idea to decide early whether all your connectors will face outward or inward. Whichever you choose, stay consistent throughout the build.
-- Test fit all of the XH connectors some are going to be tight with the wire runs.
-- You can route wires under the prototype boards if you want, this is what I did for the standby input on the motor drivers.
-- Placement in the pictures in the guide are approximate.
+
+- Test fit all components before soldering.  
+- Make sure you leave room for screwing the boards down.   
+- Some of them will not have the same number of pin holes available on either side, in this case pre place the connectors and see what works best for you.  
+- It's a good idea to decide early whether all your connectors will face outward or inward. Whichever you choose, stay consistent throughout the build.  
+- Test fit all of the XH connectors some are going to be tight with the wire runs.  
+- You can route wires under the prototype boards if you want, this is what I did for the standby input on the motor drivers.  
+- Placement in the diagrams are approximate.  
 
 - [Reference picture of my build](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/00_Connections.jpg)
 
-## Teensy 4.1 pinout table
+## Teensy 4.1 pin assignment table
 - [Teensy 4.1 pin assignments (ai generated from code)](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/pin_assignment.png)
 
 ## Motor Driver Boards
@@ -31,7 +32,6 @@
 
 ## Keyboard I2c slave and Touch sensor (MPR121) Board
 - Same as the other builds some of the connectors and wire will be close together so plan it out before soldering everything.
-- There will be a separate section for the Keyboard matrix wiring coming soon.
 - I've had good luck with the touch sensor and it will recalibrate if needed but try to keep the touch sense wires from running close to the motors if you can, but again I have yet to have an issue with touch sensing.
 - [Keyboard I2c slave and Touch Sensor diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/evofaderwing_keyboard_touch_wiring.png)
 
@@ -66,3 +66,11 @@
 - This is a tough soldering job for as many connectors as we have here but you may want to just route the 12v to one of the motor driver rails and jump out to the next one, same goes for the 12v LEDs. The same can be done for the 3.3v. I like the central location for power but it is not necessary.
 - I highly recommend a fuse, 2a has been working fine at the default led brightness (default levels set at 5 and touch at 40, they get way way too bright) and the short bursts the fader motors need.
 - I wish I had modeled in a switch on the back, not really sure why I left this out, but feel free to add one, although embedded systems do well with sudden power loss.
+
+# I2c Hub
+**No diagram needed for I2c**
+- All I2c device wiring is ran together in parallel.
+- The I2c hub can be placed in a central location, I used VHB tape to attach it next to the OLED mount, I was not sure which HUB I was going to use so I did not model stand offs for this board.
+- The I2c hub will be fed from the Teensy from Pins 18(SDA), 19(SCL), 3v3, and GND.
+- The only device that will use the I2c HUB for power is the OLED.
+- All I2c devices need to have a strong ground reference. If you experience issues with I2c you can opt to run more GND connections from any board you like to the HUB (you'll notice in my reference photo I added a second GND run from my bottom right GND rail when having strange data arriving on the I2c bus, this turned out to be software related though)
