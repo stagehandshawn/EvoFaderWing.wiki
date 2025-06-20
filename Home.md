@@ -10,7 +10,7 @@ This is a work in progress, I will be working on a build guide as I have time.
 ## Some caution to beginners that want to build this before full instructions are avaliabe
   - When the teensy 4.1 is powered externally and you want to plug in the usbc for serial output and uploading **you MUST NOT connect the power (vcc) connection on the usbc breakout board**. This can/will back-feed the usb and you will not have a good time. Common GND is critical though.
   - Always use caution when working with power even at low voltages, if you don't know look it up.
-
+  - Teensy IO is NOT 5v tolerant you must use 3.3v logic levels, most
 I am not responsible for any damage that may occur from incorrect wiring.
 
 ## Uploading to Teensy
@@ -19,9 +19,9 @@ I am not responsible for any damage that may occur from incorrect wiring.
     - Note: once the EvoFaderWing firmware is uploaded you can use the `teensy_auto_upload.py` script to upload compiled binaries to the Teensy without pressing the bootloader button.
  - [Full instructions on the Teensy can be found here](https://www.pjrc.com/teensy/first_use.html)
 
-## Uploading to Pro Micro ATMega328p 3.3v 8Mhz
- - The version of Pro Micro we are using does not come with a USB to serial chip, to upload firmware to it you will need a USB to TTL device, I recommend the FT232RL which has a genuine FTDI chip.
- - Like the Teensy you will need to press the bootloader button before uploading the firmware, the timing with the Pro Micro is a bit tricker though, you may need to try a few times to get the timing right for the upload to take.
+## Uploading to Pro Mini ATMega328p 3.3v 8Mhz
+ - The version of Pro Mini we are using does not come with a USB to serial chip, to upload firmware to it you will need a USB to TTL device, I recommend the FT232RL which has a genuine FTDI chip.
+ - Like the Teensy you will need to press the bootloader button before uploading the firmware, the timing with the Pro Mini is a bit tricker though, you may need to try a few times to get the timing right for the upload to take.
 
 ## Debugging
   - Serial debugging is available by uncommenting `-DDEBUG` in the `platformio.ini`, serial debug is slow and it will cause jitter in the fader movement, the debug output will display on the OLED but it is near impossible to read, and is mainly there to report current IP.
