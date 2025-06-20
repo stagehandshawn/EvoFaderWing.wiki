@@ -3,8 +3,8 @@
 ## Considerations before you begin
 
 - Test fit all components before soldering.  
-- Make sure you leave room for screwing the boards down.   
-- Some of them will not have the same number of pin holes available on either side, in this case pre place the connectors and see what works best for you.  
+- Make sure you don't cover the screw holes for mounting the boards.   
+- Some of the boards will not have the same number of pin holes available on either side of the mcu/motor driver, in this case pre place the XH connectors first and see what works best for you.  
 - It's a good idea to decide early whether all your connectors will face outward or inward. Whichever you choose, stay consistent throughout the build.  
 - Test fit all of the XH connectors some are going to be tight with the wire runs.  
 - You can route wires under the prototype boards if you want, this is what I did for the standby input on the motor drivers.  
