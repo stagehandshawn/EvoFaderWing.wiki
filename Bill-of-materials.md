@@ -1,94 +1,91 @@
 ## Bill of Materials (BOM)
 
-You will find most of the BOM here. I will add more when I can. You are probably going to need a decent amount of electronic building gear already, like a soldering iron and solder, wires, and general know-how of Arduino-type projects is a big help.
+> You will find most of the BOM here. I will add more when I can. You are probably going to need a decent amount of electronic building gear already, like a soldering iron and solder, flux, helping hands, zip ties and general know-how of Arduino-type projects is a big help.
 
 ### Main components
 
 - **Teensy 4.1 + Ethernet Kit**  
-  [Amazon Link](https://www.amazon.com/dp/B08RSCFBNF)
+  - [Amazon Link](https://www.amazon.com/dp/B08RSCFBNF)
 - **Teensy 4.1 Breakout Board**  
-  [Amazon Link](https://www.amazon.com/dp/B0BYTHZ6T2)
+  - [Amazon Link](https://www.amazon.com/dp/B0BYTHZ6T2)
 - **OLED 128x64**  
-  [Amazon Link](https://www.amazon.com/dp/B09C5K91H7)
+  - [Amazon Link](https://www.amazon.com/dp/B09C5K91H7)
 - **Encoder Knobs**  
-  [Amazon Link](https://www.amazon.com/dp/B0DZTX96NH)
+  - [Amazon Link](https://www.amazon.com/dp/B0DZTX96NH)
 - **LED Diffusion fits inside channel very well**  
-  [Amazon Link](https://www.amazon.com/dp/B07V3QJW1L)
+  - [Amazon Link](https://www.amazon.com/dp/B07V3QJW1L)
 - **Addressable LEDs 2.7mm (cut to 20 12-pixel strips)**  
-  [Amazon Link](https://www.amazon.com/dp/B0DWWTXJBD)
+  - [Amazon Link](https://www.amazon.com/dp/B0DWWTXJBD)
 - **Pro Mini ATmega328p 3.3V 8MHz MUST BE 3.3v Logic levels, teensy IO is not 5v tolerant**  
-  [Amazon Link](https://www.amazon.com/dp/B08LNBYLBT)
+  - [Amazon Link](https://www.amazon.com/dp/B08LNBYLBT)
 - **USB to TTL - FT232RL FTDI (i recommend this one its great) - You will need to use this for programming the Pro Mini AtMega328p, they do not have onboard usb to serial chips**  
-  [Amazon Link](https://www.amazon.com/dp/B08PK5723H)
+  - [Amazon Link](https://www.amazon.com/dp/B08PK5723H)
 - **Motor Drivers TB6612FNG X5 each drives 2 motors, not sure about these cheep ones but have been working fine for me**  
-  [Amazon Link](https://www.amazon.com/dp/B0CBLTFDZ3)
+  - [Amazon Link](https://www.amazon.com/dp/B0CBLTFDZ3)
 - **Touch Sensor MPR121**  
-  [Amazon Link](https://www.amazon.com/dp/B0DPFZ6TQV)
+  - [Amazon Link](https://www.amazon.com/dp/B0DPFZ6TQV)
 - **Motor Faders MF60T 5pk x2**  
-  [Amazon Link](https://www.amazon.com/dp/B01DT827IC)
+  - [Amazon Link](https://www.amazon.com/dp/B01DT827IC)
 - **Fader knobs - Conductive fader knobs - these have not arrived yet, for now I've been using the x32 type knobs from my X-touch but they are hard to find and/or expensive, they look like a good option, will have to modify them to fit as they are for T post like the x32 knobs**  
-[Digikey Link](https://www.digikey.com/en/products/detail/cliff-electronic-components-ltd/CP343612/22032797)
-- **Prototype Boards ElectroCookie**  
-  [Amazon Link](https://www.amazon.com/dp/B07ZYNWJ1S)
-  - 1 3x7cm prototype board for the power input and 12v to 3.3v conversion
-  - 1 Fuse holder and 2 amp fuse (2 amps seems to be holding up fine with the default brightness and motor pwm settings)
+  - [Digikey Link](https://www.digikey.com/en/products/detail/cliff-electronic-components-ltd/CP343612/22032797)
+- **Prototype Boards**  
+  - [ElectroCookie](https://www.amazon.com/dp/B07ZYNWJ1S)
+   - 1 3x7cm prototype board for the power input and 12v to 3.3v conversion
 - **USB-C Breakout Board**  
-  [Amazon Link](https://www.amazon.com/dp/B0CB2VFJ54)
+  - [Amazon Link](https://www.amazon.com/dp/B0CB2VFJ54)
 - **Encoders 652-PEC12R-4025F-S24 X20, get a few spares**  
-  [Digikey Link](https://www.digikey.com/en/products/detail/bourns-inc/PEC12R-4025F-S0024/4499646)
+  - [Digikey Link](https://www.digikey.com/en/products/detail/bourns-inc/PEC12R-4025F-S0024/4499646)
 
 ### Wire and connectors
 
 - **I/O wire 30awg FEP (including led data line), I used silicon insulated 24 and 26awg and it was a little hard to fit this is better**  
-  [Amazon Link](https://www.amazon.com/dp/B08DCXCWCF)
+  - [Amazon Link](https://www.amazon.com/dp/B08DCXCWCF)
 - **LED Power wire 26awg FEP - Small insulator fits into channel better**  
-  [Amazon Link](https://www.amazon.com/Teflon-Temperature-Yellow-Colors-Magnet/dp/B08DCF269Q)
+  - [Amazon Link](https://www.amazon.com/Teflon-Temperature-Yellow-Colors-Magnet/dp/B08DCF269Q)
 - **Power Input 22awg - I had lying around but you could probably get away with the 26awg, always use caution when picking the correct awg**  
-  [Amazon Link](https://www.amazon.com/dp/B07T4SYVYG)
+  - [Amazon Link](https://www.amazon.com/dp/B07T4SYVYG)
 - **JST-XH Connector Kit - Used for prototype board connections**  
-  [Amazon Link](https://www.amazon.com/dp/B09ZTWCZ3K)
+  - [Amazon Link](https://www.amazon.com/dp/B09ZTWCZ3K)
 - **JST-XH Connectors (larger sizes are hard to find, used these and removed wires for 10p connectors)**  
-  [Amazon Link](https://www.amazon.com/dp/B0DS2GHWRS)
+  - [Amazon Link](https://www.amazon.com/dp/B0DS2GHWRS)
 - **Dupont connectors for I2c connections**  
-  [Amazon Link](https://www.amazon.com/dp/B0B152WRSW)
+  - [Amazon Link](https://www.amazon.com/dp/B0B152WRSW)
 - **JST-SM connectors for key matrix wiring**  
-  [Amazon Link](https://www.amazon.com/dp/B07CTKD7P4)
+  - [Amazon Link](https://www.amazon.com/dp/B07CTKD7P4)
 - **JST-PH connectors - I used these for connecting the led strips together because they are smaller, it's hard to find 3R housings by themselves but I had this kit, you may want to use JST-SM easier to find but larger**  
-  [Amazon Link](https://www.amazon.com/dp/B0D4VFXPCY)
+  - [Amazon Link](https://www.amazon.com/dp/B0D4VFXPCY)
 - **JST-XH and Dupont Crimper - Works great for JST-XH, and it's ok with Dupont**  
-  [Amazon Link](https://www.amazon.com/dp/B00YGLKBSK)
+  - [Amazon Link](https://www.amazon.com/dp/B00YGLKBSK)
 
 ### Keyboard
 
-- **Gateron G Pro 3.0 Brown Switches**
-
-  [Amazon Link](https://www.amazon.com/dp/B0CF8DWDGF)
+- **Gateron G Pro 3.0 Brown Switches**  
+  - [Amazon Link](https://www.amazon.com/dp/B0CF8DWDGF)
 - **Keycap of your liking, I used XDA**  
-  [Amazon Link](https://www.amazon.com/dp/B0BWMNZ2QH)
-- **Diodes**  
-  [Amazon Link](https://www.amazon.com/dp/B0CKRMK45V)
+  - [Amazon Link](https://www.amazon.com/dp/B0BWMNZ2QH)
+- **Diodes**   
+  - [Amazon Link](https://www.amazon.com/dp/B0CKRMK45V)
 - **Solid copper wire for matrix no insulation**  
-  [Amazon Link](https://www.amazon.com/dp/B0CNG84DR6)
-- **Heatshrink**
-  Various sizes used throughout project, but very important for not shorting keyboard matrix
+  - [Amazon Link](https://www.amazon.com/dp/B0CNG84DR6)
+- **Heatshrink**  
+  - Various sizes used throughout project, but very important for not shorting keyboard matrix
 
 ### I2C & Power
 
 - **I2C Breakout DFRobot DFR0759**  
-  [Digikey Link](https://www.digikey.com/en/products/detail/dfrobot/DFR0759/13688339)
+  - [Digikey Link](https://www.digikey.com/en/products/detail/dfrobot/DFR0759/13688339)
 - **DC to DC Converter DFRobot DFR1015**  
-  [Digikey Link](https://www.digikey.com/en/products/detail/dfrobot/DFR1015/18069278)
+  - [Digikey Link](https://www.digikey.com/en/products/detail/dfrobot/DFR1015/18069278)
 - **Power Supply 12v**  
-  [Amazon Link](https://www.amazon.com/dp/B01D8FLXJU)
-  - 1x Female DC barrel connector (don't use cheap plastic ones)
-    [Amazon Link](https://www.amazon.com/Threaded-Adapter-Connector-Dustproof-lkelyonewy/dp/B091PS6XQ4)
-
+  - [Amazon Link](https://www.amazon.com/dp/B01D8FLXJU)
+   - 1x Female DC barrel connector (don't use cheap plastic ones)  
+     - [Amazon Link](https://www.amazon.com/Threaded-Adapter-Connector-Dustproof-lkelyonewy/dp/B091PS6XQ4)
+    - 1 Fuse holder and 2 amp fuse (2 amps seems to be holding up fine with the default brightness and motor pwm settings)
 ### Hardware
 
 - M3 screws, 6mm(stand offs), 8mm(fader mount) , 12mm(top plate) , and 25mm(encoder mount) flat or buttonhead
 - M3 heatset inserts
 
 ### Filament used ABS-GF
-- Siraya Tech Fibreheart ABS-GF 
-
-  [Amazon Link](https://www.amazon.com/dp/B0CSV8XBPV)
+- Siraya Tech Fibreheart ABS-GF  
+  - [Amazon Link](https://www.amazon.com/dp/B0CSV8XBPV)
