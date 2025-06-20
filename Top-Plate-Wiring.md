@@ -12,7 +12,7 @@
 
 
 
-### Wiring Encoder Pins:
+### Wiring Encoder Pins
 ***
 **Looking from the back with the 3 pins facing up the pins are** **`Pin 2 | GND | Pin 1`**
 
