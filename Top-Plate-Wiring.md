@@ -36,6 +36,9 @@
 
 
 ### Encoder Wiring
+[Encoder slave wiring diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/evofaderwing_encoder_slave_wiring.png)
+
+- Starting from the top right of the Top Plate we will wire each 2 pins of the encoder data lines. all encoder wiring should exit the left of the Top Plate so when turned over they are just above the encoder slaves.
 
 - The extra length of wire should be about as long as the height of the top plate for installation, if you didn't mess up like me and use too large of wire with silicone jackets you can get away with using more length than that for even easier installation.
 
@@ -44,7 +47,7 @@
 - You are going to measure out each run from the encoder pin to the end of the encoder mount and then add the desired extra service length to the wire.
 - Solder the wire onto the pin and add heat shrink if you want.
 
-> Tip: Use as many different colors as you can and keep track of the current XH connector you are wiring for, once you have the number of wires to complete a connector, clean the wires up and cut them all at once nice and flush then crimp and add connector, use a sharpy to lable the connector.
+> Tip: Use as many different colors as you can and keep track of the current XH connector you are wiring for, once you have the number of wires to complete a connector, clean the wires up and cut them all at once nice and flush then crimp and add connector, use a sharpie to label the connector. Use the [Encoder slave wiring diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/evofaderwing_encoder_slave_wiring.png) for refrence.
 
 ![encoder_top_plate_all](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/top_plate/top_plate_all.jpg)
 
