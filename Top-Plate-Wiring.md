@@ -1,4 +1,3 @@
-# Top Plate wiring
 ## Encoders
 ### Prepare
  - Prepare the encoder mount by installing the heat set inserts into the mount, it is designed so that the M3 screws will screw into the insert opposite the side they are pressed in, this will eliminate the chance that they pull out when we torque down the mount.
