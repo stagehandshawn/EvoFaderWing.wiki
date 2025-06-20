@@ -52,11 +52,8 @@
 
 
 # Top plate
-**Top plate wiring considerations**
-- Wiring
-    - Leave service slack in all wires coming off of the top plate
-    - I suggest at least an extra 25cm from the edge of the top plate where you would zip tie them off.
-- Diagrams Coming soon...
+- Encoders
+  - [Wiring Guide](https://github.com/stagehandshawn/EvoFaderWing/wiki/Top-Plate-Wiring)
 
 # Power distribution 
 **I do not currently have a diagram for power**
