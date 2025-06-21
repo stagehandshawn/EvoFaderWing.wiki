@@ -26,7 +26,7 @@
   - [Amazon Link](https://www.amazon.com/dp/B0DPFZ6TQV)
 - **Motor Faders MF60T 5pk x2**  
   - [Amazon Link](https://www.amazon.com/dp/B01DT827IC)
-- **Fader knobs - Conductive fader knobs - these have not arrived yet, for now I've been using the x32 type knobs from my X-touch but they are hard to find and/or expensive, they look like a good option, will have to modify them to fit as they are for T post like the x32 knobs**  
+- **Fader knobs - Conductive - Cliff CP343612 - I really like these fader knobs they work well with the touch sensor and look better than the X32 knobs, they are not the correct size they are built for T-Bar post faders but I wrapped the fader post in some heavy duty foil and they hold well and work well, I am looking at a better 3d printed solution for mounting them, if anyone finds some 8mm straight post conductive fader knobs please make a discussion about it or email me.**  
   - [Digikey Link](https://www.digikey.com/en/products/detail/cliff-electronic-components-ltd/CP343612/22032797)
 - **Prototype Boards**  
   - [ElectroCookie](https://www.amazon.com/dp/B07ZYNWJ1S)
