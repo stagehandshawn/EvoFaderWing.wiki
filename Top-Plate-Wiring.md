@@ -7,7 +7,7 @@
 - Install 10 encoders into their mounting locations.
   - There are 3 pins on one side of the encoder and 2 on the other, the side with 2 pins should be facing down toward the faders. The 3 pins should be facing the top.
 
-- Insert a M3x25 screw into each location on the top plate and screw the mount down, ensure that all encoders are in the correct orientation.
+- Insert a M3x20 screw into each location on the top plate and screw the mount down, ensure that all encoders are in the correct orientation.
 
 
 
