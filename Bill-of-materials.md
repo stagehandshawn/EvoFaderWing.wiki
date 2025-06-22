@@ -18,15 +18,15 @@
   - [Amazon Link](https://www.amazon.com/dp/B0DWWTXJBD)
 - **Pro Mini ATmega328p 3.3V 8MHz MUST BE 3.3v Logic levels, teensy IO is not 5v tolerant**  
   - [Amazon Link](https://www.amazon.com/dp/B08LNBYLBT)
-- **USB to TTL - FT232RL FTDI (i recommend this one its great) - You will need to use this for programming the Pro Mini AtMega328p, they do not have onboard usb to serial chips**  
+- **USB to TTL - FT232RL FTDI (I recommend this one, its great) - You will need to use this for programming the Pro Mini AtMega328p, they do not have onboard usb to serial chips**  
   - [Amazon Link](https://www.amazon.com/dp/B08PK5723H)
-- **Motor Drivers TB6612FNG X5 each drives 2 motors, not sure about these cheep ones but have been working fine for me**  
+- **Motor Drivers TB6612FNG X5 each drives 2 motors, not sure about these cheap ones but they have been working fine for me**  
   - [Amazon Link](https://www.amazon.com/dp/B0CBLTFDZ3)
 - **Touch Sensor MPR121**  
   - [Amazon Link](https://www.amazon.com/dp/B0DPFZ6TQV)
 - **Motor Faders MF60T 5pk x2**  
   - [Amazon Link](https://www.amazon.com/dp/B01DT827IC)
-- **Fader knobs - Conductive - Cliff CP343612 - I really like these fader knobs they work well with the touch sensor and look better than the X32 knobs, they are not the correct size they are built for T-Bar post faders but I wrapped the fader post in some heavy duty foil and they hold well and work well, I am looking at a better 3d printed solution for mounting them, if anyone finds some 8mm straight post conductive fader knobs please make a discussion about it or email me.**  
+- **Fader knobs - Conductive - Cliff CP343612 - I really like these fader knobs they work well with the touch sensor and look better than the X32 knobs, they are not the correct size they are built for T-Bar post faders but I wrapped the fader post in some heavy duty foil and they hold well and work well, (I found an 8mm post version it is on it's way to be, I'll update when they arrive)**  
   - [Digikey Link](https://www.digikey.com/en/products/detail/cliff-electronic-components-ltd/CP343612/22032797)
 - **Prototype Boards**  
   - [ElectroCookie](https://www.amazon.com/dp/B07ZYNWJ1S)
@@ -38,19 +38,19 @@
 
 ### Wire and connectors
 
-- **I/O wire 30awg FEP (including led data line), I used silicon insulated 24 and 26awg and it was a little hard to fit this is better**  
+- **I/O wire 30awg FEP (including led data line), I used silicon insulated 24 and 26awg and it was a little hard to close the top plate, this is better**  
   - [Amazon Link](https://www.amazon.com/dp/B08DCXCWCF)
 - **LED Power wire 26awg FEP - Small insulator fits into channel better**  
   - [Amazon Link](https://www.amazon.com/Teflon-Temperature-Yellow-Colors-Magnet/dp/B08DCF269Q)
-- **Power Input 22awg - I had lying around but you could probably get away with the 26awg, always use caution when picking the correct awg**  
+- **Power Input 22awg - I had these lying around but you could probably get away with the 26awg, always use caution when picking the correct awg**  
   - [Amazon Link](https://www.amazon.com/dp/B07T4SYVYG)
 - **JST-XH Connector Kit - Used for prototype board connections**  
   - [Amazon Link](https://www.amazon.com/dp/B09ZTWCZ3K)
-- **JST-XH Connectors (larger sizes are hard to find, used these and removed wires for 10p connectors)**  
+- **JST-XH Connectors (larger sizes are hard to find, if you can find just the connectors get them, used these and removed wires for 10p connectors)**  
   - [Amazon Link](https://www.amazon.com/dp/B0DS2GHWRS)
 - **Dupont connectors for I2c connections**  
   - [Amazon Link](https://www.amazon.com/dp/B0B152WRSW)
-- **JST-SM connectors for key matrix wiring**  
+- **JST-SM connectors for key matrix wiring, these are a little big but easier to crimp, you don't have to use them but I like to be able to disconnect everything especially for a first build, easier to install too**  
   - [Amazon Link](https://www.amazon.com/dp/B07CTKD7P4)
 - **JST-PH connectors - I used these for connecting the led strips together because they are smaller, it's hard to find 3R housings by themselves but I had this kit, you may want to use JST-SM easier to find but larger**  
   - [Amazon Link](https://www.amazon.com/dp/B0D4VFXPCY)
@@ -83,9 +83,10 @@
     - 1 Fuse holder and 2 amp fuse (2 amps seems to be holding up fine with the default brightness and motor pwm settings)
 ### Hardware
 
-- M3 screws, 6mm(stand offs), 8mm(fader mount) , 12mm(top plate) , and 25mm(encoder mount) flat or buttonhead
-- M3 heatset inserts
+- M3 screws, 6mm(stand offs), 8mm(fader mount) , 12mm(top plate) , and 20mm(encoder mount) flat or button-head
+- M3 heat-set inserts
 
 ### Filament used ABS-GF
 - Siraya Tech Fibreheart ABS-GF  
   - [Amazon Link](https://www.amazon.com/dp/B0CSV8XBPV)
+  - * This filament requires a hardened steel nozzle
