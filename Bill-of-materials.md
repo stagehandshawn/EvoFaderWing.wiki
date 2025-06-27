@@ -33,7 +33,7 @@
    - 1 3x7cm prototype board for the power input and 12v to 3.3v conversion
 - **USB-C Breakout Board**  
   - [Amazon Link](https://www.amazon.com/dp/B0CB2VFJ54)
-- **Encoders 652-PEC12R-4025F-S24 X20, get a few spares**  
+- **Encoders 652-PEC12R-4025F-S24 X20, get a few spares these are without detents I think for the next version I'll be using detents if I can find some that are smooth, but it's personal preference.**  
   - [Digikey Link](https://www.digikey.com/en/products/detail/bourns-inc/PEC12R-4025F-S0024/4499646)
 
 ### Wire and connectors
