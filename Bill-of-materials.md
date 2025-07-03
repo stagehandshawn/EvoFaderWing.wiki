@@ -22,7 +22,7 @@
   - [Amazon Link](https://www.amazon.com/dp/B08PK5723H)
 - **Motor Drivers TB6612FNG X5 each drives 2 motors, not sure about these cheap ones but they have been working fine for me**  
   - [Amazon Link](https://www.amazon.com/dp/B0CBLTFDZ3)
-- **Touch Sensor MPR121**  
+- **Touch Sensor MPR121, You can find 5v compatible boards this one is 3.3v only**  
   - [Amazon Link](https://www.amazon.com/dp/B0DPFZ6TQV)
 - **Motor Faders MF60T 5pk x2**  
   - [Amazon Link](https://www.amazon.com/dp/B01DT827IC)
