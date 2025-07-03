@@ -89,7 +89,7 @@ Also to get accurate reading of the faders position you will need to connect the
 >   Once the next version is released I will be switching to a 12v and 5v powered system only (logic levels still stay at 3.3v).
 - You can run the whole system using 5V and 12v by changing the following
   - Pro Micros must be powered from the RAW pin and they will accept 5v.
-  - The MPR121 sensor board I used is not 5v compatible but you can find MRP121s that will accept 5v, you will need one.
+  - The MPR121 sensor board is 3.3v input only, you can route the I2c power to it for power, remembering to not connect anything else to the i2c hub except the OLED and teensy.
   - The motor drivers will be wired the same as they are for 3.3v.
   - The faders must be connected to the teensy 3.3v pin for accurate readings.
 
