@@ -55,19 +55,48 @@
 - Encoders
   - [Wiring Guide](https://github.com/stagehandshawn/EvoFaderWing/wiki/Top-Plate-Wiring)
 
-# Power distribution 
+# Power Distribution 
+
 **I do not currently have a diagram for power**
-- The center stand offs are spaced to fit the smaller electro cookie prototype board, this was my plan originally but opted to use the below mentioned board to have some more space for connectors and a fuse, you may want to use the electro cookie board for the input and DCtoDC and opt for less connectors on the power board and just run the power to the rails and jump from there, I should have done this.
-- I used a 7x3cm prototype board for housing the power distribution
+
+> I have made power changes, the teensy can run using 3.3v into the 3v3 rails but this is a non standard way of powering it, I recommend sending 5v to VIN
+
+
+I have added a second DC-to-DC (12v to 5v) converter located at the top center to power the teensy using its VIN pin which requires 5v. If you power the teensy with 3.3v from the 3v3 pins then you will not be able to use USB HID (new features coming soon with HID). I have not modeled stand offs to mount this yet and may switch over to a full 5v power system and use only 3.3v for logic.
+
+## ⚠️ IMPORTANT WARNINGS
+
+**If using 5v power to power the teensy you must make sure you do not connect the teensy 3.3v pins to any other power source.** Those pins should only be used to power the OLED screen and not be connected to the power source on any of the other boards. 
+
+Also to get accurate reading of the faders position you will need to connect the faders 3.3v power to the teensy 3v3 pins, as the teensy will use this as a reference when doing analog reads.
+
+**Never power the teensy from an external power source and USB at the same time**
+
+- Remove the VCC wire from the USB cable/breakout board or you can cut the VBUS and VIN traces on the back side of the teensy. Also you can add some diodes to the traces after cutting them if you wish. You can find a lot of information on how to do this on the [official teensy website](https://www.pjrc.com/teensy/).
+
+## Setup (See wiring diagrams for power input locations)
+
+- Currently all ATmega328p boards are powered from the center DCtoDC (12v to 3.3v) using their VCC pins, also the MRP121 (touch sensor) is also powered using 3.3v, the logic side of the motor drivers are also using 3.3v.  
+- Motor power is 12v (the motors run at a reduced PWM).  
+
+- I used a 7x3cm prototype board for housing the power distribution, the center stand-offs fit this boards but you'll have to hone out the holes in the board as they are made for m2 screws.
 - I used 3 22 awg wires each for 12v and gnd just to be sure, but it's overkill.
 - This is a tough soldering job for as many connectors as we have here but you may want to just route the 12v to one of the motor driver rails and jump out to the next one, same goes for the 12v LEDs. The same can be done for the 3.3v. I like the central location for power but it is not necessary.
 - I highly recommend a fuse, 2a has been working fine at the default led brightness (default levels set at 5 and touch at 40, they get way way too bright) and the short bursts the fader motors need.
-- I wish I had modeled in a switch on the back, not really sure why I left this out, but feel free to add one, although embedded systems do well with sudden power loss.
+
+** **
+**Using 5v and 12v Power Only**
+>   Once the next version is released I will be switching to a 12v and 5v powered system only (logic levels still stay at 3.3v).
+- You can run the whole system using 5V and 12v by changing the following
+  - Pro Micros must be powered from the RAW pin and they will accept 5v.
+  - The MPR121 sensor board I used is not 5v compatible but you can find MRP121s that will accept 5v, you will need one.
+  - The motor drivers will be wired the same as they are for 3.3v.
+  - The faders must be connected to the teensy 3.3v pin for accurate readings.
 
 # I2c Hub
 **No diagram needed for I2c**
 - All I2c device wiring is ran together in parallel.
 - The I2c hub can be placed in a central location, I used VHB tape to attach it next to the OLED mount, I was not sure which HUB I was going to use so I did not model stand offs for this board.
 - The I2c hub will be fed from the Teensy from Pins 18(SDA), 19(SCL), 3v3, and GND.
-- The only device that will use the I2c HUB for power is the OLED.
+- The only device that will use the I2c HUB for power is the OLED (do not connect power from any other sources to the HUB).
 - All I2c devices need to have a strong ground reference. If you experience issues with I2c you can opt to run more GND connections from any board you like to the HUB (you'll notice in my reference photo I added a second GND run from my bottom right GND rail when having strange data arriving on the I2c bus, this turned out to be software related though)
