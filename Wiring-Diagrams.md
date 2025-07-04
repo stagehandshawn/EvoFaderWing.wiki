@@ -2,13 +2,13 @@
 
 ## Considerations before you begin
 
-- Test fit all components before soldering.  
-- Make sure you don't cover the screw holes for mounting the boards.   
-- Some of the boards will not have the same number of pin holes available on either side of the mcu/motor driver, in this case pre place the XH connectors first and see what works best for you.  
-- It's a good idea to decide early whether all your connectors will face outward or inward. Whichever you choose, stay consistent throughout the build.  
-- Test fit all of the XH connectors some are going to be tight with the wire runs.  
-- You can route wires under the prototype boards if you want, this is what I did for the standby input on the motor drivers.  
-- Placement in the diagrams are approximate.  
+-  Test fit all components before soldering.  
+-  Make sure you don't cover the screw holes for mounting the boards.  
+-  Some of the boards will not have the same number of pin holes available on either side of the mcu/motor driver, in this case pre place the XH connectors first and see what works best for you.  
+-  It's a good idea to decide early whether all your connectors will face outward or inward. Whichever you choose, stay consistent throughout the build.  
+-  Test fit all of the XH connectors some are going to be tight with the wire runs.  
+-  You can route wires under the prototype boards if you want, this is what I did for the standby input on the motor drivers.  
+-  Placement in the diagrams are approximate.  
 
 - [Reference picture of my build](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/00_Connections.jpg)
 
@@ -78,11 +78,10 @@ Also to get accurate reading of the faders position you will need to connect the
 
 - Currently all ATmega328p boards are powered from the center DCtoDC (12v to 3.3v) using their VCC pins, also the MRP121 (touch sensor) is also powered using 3.3v, the logic side of the motor drivers are also using 3.3v.  
 - Motor power is 12v (the motors run at a reduced PWM).  
-
-- I used a 7x3cm prototype board for housing the power distribution, the center stand-offs fit this boards but you'll have to hone out the holes in the board as they are made for m2 screws.
-- I used 3 22 awg wires each for 12v and gnd just to be sure, but it's overkill.
-- This is a tough soldering job for as many connectors as we have here but you may want to just route the 12v to one of the motor driver rails and jump out to the next one, same goes for the 12v LEDs. The same can be done for the 3.3v. I like the central location for power but it is not necessary.
-- I highly recommend a fuse, 2a has been working fine at the default led brightness (default levels set at 5 and touch at 40, they get way way too bright) and the short bursts the fader motors need.
+- I used a 7x3cm prototype board for housing the power distribution, the center stand-offs fit this boards but you'll have to hone out the holes in the board as they are made for m2 screws.  
+- I used 3 22 awg wires each for 12v and gnd just to be sure, but it's overkill.  
+- This is a tough soldering job for as many connectors as we have here but you may want to just route the 12v to one of the motor driver rails and jump out to the next one, same goes for the 12v LEDs. The same can be done for the 3.3v. I like the central location for power but it is not necessary.  
+- I highly recommend a fuse, 2a has been working fine at the default led brightness (default levels set at 5 and touch at 40, they get way way too bright) and the short bursts the fader motors need.  
 
 ** **
 **Using 5v and 12v Power Only**
