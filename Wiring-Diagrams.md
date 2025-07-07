@@ -97,5 +97,5 @@ Also to get accurate reading of the faders position you will need to connect the
 - All I2c device wiring is ran together in parallel.
 - The I2c hub can be placed in a central location, I used VHB tape to attach it next to the OLED mount, I was not sure which HUB I was going to use so I did not model stand offs for this board.
 - The I2c hub will be fed from the Teensy from Pins 18(SDA), 19(SCL), 3v3, and GND.
-- The only device that will use the I2c HUB for power is the OLED (do not connect power from any other sources to the HUB).
+- The only devices that will use the I2c HUB for power is the Oled (and MRP121 if you're going to use 12v and 5v only sources), do not connect power from any other sources to the HUB.
 - All I2c devices need to have a strong ground reference. If you experience issues with I2c you can opt to run more GND connections from any board you like to the HUB (you'll notice in my reference photo I added a second GND run from my bottom right GND rail when having strange data arriving on the I2c bus, this turned out to be software related though)
