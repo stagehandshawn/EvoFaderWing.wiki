@@ -10,7 +10,7 @@
 -  You can route wires under the prototype boards if you want, this is what I did for the standby input on the motor drivers.  
 -  Placement in the diagrams are approximate.  
 
-- [Reference picture of my build](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/00_Connections.jpg)
+- [Reference picture of my build](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/finished_electronics_bay.jpg)
 
 ## Teensy 4.1 pin assignment table
 - [Teensy 4.1 pin assignments (ai generated from code)](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/pin_assignment.png)
