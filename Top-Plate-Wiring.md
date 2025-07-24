@@ -87,11 +87,13 @@
     - Use leaded solder for an easier time soldering
     - Use thin solder wire (.4mm - .6mm)
 - Be careful to keep the wire inside the profile of the LED strip so it will fit into the channel
-- ⚠️ WARNING - Add e-tape over the solder connections so they do not short on the fader bodies, heatshrink is too bulky here
-![led_placed](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/led_images/led_strip_placed.jpg)
 
 - Use enough wire so that you will be able to crimp your connectors and tuck them back the fader motors to keep them out of the way
 ![led_tucked](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/led_images/led_connectors_tuckedin.jpg)
+
+- ⚠️ WARNING - Add e-tape over the solder connections after placing them so they do not short on the fader bodies, heatshrink is too bulky here, the e-tape will hold them in place while you screw the faders into the body as well
+![led_placed](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/led_images/led_strip_placed.jpg)
+
 
 #### LED Power and data input
 -  The first pixel starts at the top of Fader 1, which is the top right location looking from the back.
@@ -99,8 +101,6 @@
 
 - I used power injection on the last led strip to keep from any voltage drop causing colors to not mix well, I believe this is overkill especially with 12v LEDS but there are a lot of solder joints and places for voltage drop to take place so better to just inject power at the end
 ![led_input](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/led_images/led_power_injection.jpg)
-
-
 
 ## Faders
 ### Fader power and ground rails
