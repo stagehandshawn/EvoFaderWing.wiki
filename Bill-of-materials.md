@@ -54,7 +54,7 @@
   - [Amazon Link](https://www.amazon.com/dp/B07CTKD7P4)
 - **JST-PH connectors - I used these for connecting the led strips together because they are smaller, it's hard to find 3R housings by themselves but I had this kit, you may want to use JST-SM easier to find but larger**  
   - [Amazon Link](https://www.amazon.com/dp/B0D4VFXPCY)
-- **JST-XH and Dupont Crimper - Works great for JST-XH, and it's ok with Dupont**  
+- **JST-XH and Dupont Crimper - Works ok for JST-XH, and it's ok with Dupont the crimper in the above kit is much nicer though**  
   - [Amazon Link](https://www.amazon.com/dp/B00YGLKBSK)
 
 ### Keyboard
