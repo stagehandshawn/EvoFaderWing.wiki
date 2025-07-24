@@ -38,7 +38,7 @@
 
 > 5v Notice:
 >> You can run a 5v system if you replace the 3.3v with 5v AND use the RAW input pin instead of vcc
->> If you use 5v on the vcc pin you will fry the ProMicro, ONLY the RAW pin is 5v tolerant
+>> If you use 5v on the vcc pin you will fry the ProMini, ONLY the RAW pin is 5v tolerant
 
 - [Encoder I2c Slaves diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/evofaderwing_encoder_slave_wiring.png)
 ![encoder_diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/evofaderwing_encoder_slave_wiring.png)
@@ -50,7 +50,7 @@
 > 5v Notice:
 
 > To run 5v system the MPR121 Touch sensor will need to be powered directly from the Teensy 3v3 pin, you can use the I2C hub that you use to power the OLED screen to power the MPR121
->> ProMicro: You can run a 5v system if you replace the 3.3v with 5v AND use the RAW input pin instead of vcc If you use 5v on the vcc pin you will fry the ProMicro, ONLY the RAW pin is 5v tolerant
+>> ProMini: You can run a 5v system if you replace the 3.3v with 5v AND use the RAW input pin instead of vcc If you use 5v on the vcc pin you will fry the ProMini, ONLY the RAW pin is 5v tolerant
 
 
 - [Keyboard I2c slave and Touch Sensor diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/evofaderwing_keyboard_touch_wiring.png)
