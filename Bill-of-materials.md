@@ -38,7 +38,7 @@
 
 ### Wire and connectors
 
-- **I/O wire 30awg FEP (including led data line), I used silicon insulated 24 and 26awg and it was a little hard to close the top plate, this is better**  
+- **I/O wire 30awg FEP or silicone (including led data line), I used silicon insulated 24 and 26awg and it was a little hard to close the top plate, this is better but fep can be very hard to strip**  
   - [Amazon Link](https://www.amazon.com/dp/B08DCXCWCF)
 - **LED Power wire 26awg FEP - Small insulator fits into channel better**  
   - [Amazon Link](https://www.amazon.com/Teflon-Temperature-Yellow-Colors-Magnet/dp/B08DCF269Q)
