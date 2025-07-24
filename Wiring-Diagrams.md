@@ -23,6 +23,10 @@
 - JST-XH connectors match the standard PCB pin spacing, but when two are placed side by side, the center pin between them becomes inaccessible.
 - The first 2 motor drivers are installed on one protoboard to leave room for a 10p XH connector for running the analog input wires from the faders to the teensy to help with installation.
 - The board that only gets 2 motor drivers will be used for analog thru. At the bottom solder in 2 10pin XH connectors, make sure they are on the same side of the protoboard. this will make wiring much cleaner and easier. One side will route directly to the analog in pins of the teensy and the other to the touch pins on the faders.
+
+> 5v Notice:
+>> You can run a 5v system if you replace the 3.3v input on the motor driver with 5v (double check your version is 5v tolerant!)
+
 - [Motor Drivers diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/evofaderwing_motor_wiring.png)
 ![motor_diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/evofaderwing_motor_wiring.png)
 
@@ -31,12 +35,24 @@
 - You may want to use 90 degree dupont connections for top I2c pins (A4, A5).
 - You can place power connectors anywhere on the rail you like.
 - If you experience issues with I2c you may want to connect another GND from the problem mcu directly to the I2c hub (everything will share a reference ground but more is better than too few.
+
+> 5v Notice:
+>> You can run a 5v system if you replace the 3.3v with 5v AND use the RAW input pin instead of vcc
+>> If you use 5v on the vcc pin you will fry the ProMicro, ONLY the RAW pin is 5v tolerant
+
 - [Encoder I2c Slaves diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/evofaderwing_encoder_slave_wiring.png)
 ![encoder_diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/evofaderwing_encoder_slave_wiring.png)
 
 ## Keyboard I2c slave and Touch sensor (MPR121) Board
 - Same as the other builds some of the connectors and wire will be close together so plan it out before soldering everything.
 - I've had good luck with the touch sensor and it will recalibrate if needed but try to keep the touch sense wires from running close to the motors if you can, but again I have yet to have an issue with touch sensing.
+
+> 5v Notice:
+
+> To run 5v system the MPR121 Touch sensor will need to be powered directly from the Teensy 3v3 pin, you can use the I2C hub that you use to power the OLED screen to power the MPR121
+>> ProMicro: You can run a 5v system if you replace the 3.3v with 5v AND use the RAW input pin instead of vcc If you use 5v on the vcc pin you will fry the ProMicro, ONLY the RAW pin is 5v tolerant
+
+
 - [Keyboard I2c slave and Touch Sensor diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/evofaderwing_keyboard_touch_wiring.png)
 ![key_touch_diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/evofaderwing_keyboard_touch_wiring.png)
 
