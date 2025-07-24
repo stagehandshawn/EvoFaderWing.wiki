@@ -24,7 +24,7 @@
 - The first 2 motor drivers are installed on one protoboard to leave room for a 10p XH connector for running the analog input wires from the faders to the teensy to help with installation.
 - The board that only gets 2 motor drivers will be used for analog thru. At the bottom solder in 2 10pin XH connectors, make sure they are on the same side of the protoboard. this will make wiring much cleaner and easier. One side will route directly to the analog in pins of the teensy and the other to the touch pins on the faders.
 - [Motor Drivers diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/evofaderwing_motor_wiring.png)
-![motor_diagram](- [Motor Drivers diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/evofaderwing_motor_wiring.png))
+![motor_diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/evofaderwing_motor_wiring.png)
 
 ## Encoder I2c Slave Boards
 - Keep the serial Rx and TX pins available for uploading firmware and serial debugging just in case.
@@ -47,6 +47,7 @@
 - The bare copper makes for a great place to zip tie wires off.
 - I suggest using smaller gauge wire as it adds up quickly and you will end of with quite the bundle, especially if you use silicone insulated wire.
 - [Keyboard Matrix (key plates) diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/evofaderwing_keyboard_matrix_wring.png)
+![matrix](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/evofaderwing_keyboard_matrix_wring.png)
 
 ## Faders MF60T
 - You can and I suggest you remove the plastic cover over the 4 pins opposite the motor.
@@ -54,6 +55,7 @@
 - Use heat shrink on any exposed copper.
 - Even with the single bus bar I suggest you wire in more than one contact point to the GND and VCC, you can solder in more XH connectors into the power rails, I think I used 2 points for each bus bar.
 - [Faders MF60T diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/fader_MF60T_pinout.png)
+![faders](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/fader_MF60T_pinout.png)
 
 
 # Top plate
