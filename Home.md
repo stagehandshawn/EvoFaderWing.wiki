@@ -28,7 +28,7 @@ I am not responsible for any damage that may occur from incorrect wiring.
   - Use a serial monitor for verbose output processing/setup of systems.
   - Not all debug output is enabled extremely verbose outputs have been commented out but are still available.
   - If you have issues with saved settings in the EEPROM you can just modify the `*_EEPROM_SIGNATURE` in `EEPROM.h` and it will not read from EEPROM for those specified settings until defaults are saved.
-  - Holding down key `401` during boot should reset the network to default `DHCP=true` but I have had trouble with it not registering before, I added some time to the timeout but have not checked it yet. If you have the OLED installed it will display the current IP.
+  - Pressing key `401` rapidly 5 times after complete boot but before 5 seconds have passed will reset the network to default `DHCP=true` you will see all faders flash red. After a network reset you will need to power cycle for it to take affect.
 
 ## Web GUI
   - There is a web gui available for network and system settings.
