@@ -1,4 +1,4 @@
-# Wiring diagrams (work in progress)
+# Wiring diagrams
 
 ## Considerations before you begin
 
