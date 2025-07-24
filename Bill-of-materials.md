@@ -76,7 +76,8 @@
   - [Digikey Link](https://www.digikey.com/en/products/detail/dfrobot/DFR0759/13688339)
 - **DC to DC Converter DFRobot DFR1015**  
   - [Digikey Link](https://www.digikey.com/en/products/detail/dfrobot/DFR1015/18069278)
-- **Power Supply 12v**  
+- **Power Supply 12v** 
+  - You don't need a very high amperage psu I've tested with 3A, but I already had this one  
   - [Amazon Link](https://www.amazon.com/dp/B01D8FLXJU)
    - 1x Female DC barrel connector (don't use cheap plastic ones)  
      - [Amazon Link](https://www.amazon.com/Threaded-Adapter-Connector-Dustproof-lkelyonewy/dp/B091PS6XQ4)
@@ -89,4 +90,5 @@
 ### Filament used ABS-GF
 - Siraya Tech Fibreheart ABS-GF  
   - [Amazon Link](https://www.amazon.com/dp/B0CSV8XBPV)
+  - I've noticed this filament seems to be more brittle than standard ABS due to the glass fibers but I still really like it and it's holding up well. 
   - * This filament requires a hardened steel nozzle
