@@ -57,11 +57,6 @@
 - [Faders MF60T diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/fader_MF60T_pinout.png)
 ![faders](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/fader_MF60T_pinout.png)
 
-
-# Top plate
-- Encoders
-  - [Wiring Guide](https://github.com/stagehandshawn/EvoFaderWing/wiki/Top-Plate-Wiring)
-
 # Power Distribution 
 
 **I do not currently have a diagram for power**
@@ -106,3 +101,7 @@ Also to get accurate reading of the faders position you will need to connect the
 - The I2c hub will be fed from the Teensy from Pins 18(SDA), 19(SCL), 3v3, and GND.
 - The only devices that will use the I2c HUB for power is the Oled (and MRP121 if you're going to use 12v and 5v only sources), do not connect power from any other sources to the HUB.
 - All I2c devices need to have a strong ground reference. If you experience issues with I2c you can opt to run more GND connections from any board you like to the HUB (you'll notice in my reference photo I added a second GND run from my bottom right GND rail when having strange data arriving on the I2c bus, this turned out to be software related though)
+
+
+# Top plate
+  - [Wiring Guide](https://github.com/stagehandshawn/EvoFaderWing/wiki/Top-Plate-Wiring)
