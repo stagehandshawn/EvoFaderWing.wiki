@@ -7,6 +7,8 @@ This is a work in progress, I will be working on a build guide as I have time.
 
 ## [[Wiring Diagrams]]
 
+## [[Assembly]]
+
 ## Some caution to beginners that want to build this before full instructions are avaliabe
   - When the teensy 4.1 is powered externally and you want to plug in the usbc for serial output and uploading **you MUST NOT connect the power (vcc) connection on the usbc breakout board**. This can/will back-feed the usb and you will not have a good time. Common GND is critical though.
   - Always use caution when working with power even at low voltages, if you don't know look it up.
