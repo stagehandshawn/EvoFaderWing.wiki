@@ -11,9 +11,11 @@
 -  Placement in the diagrams are approximate.  
 
 - [Reference picture of my build](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/finished_electronics_bay.jpg)
+![ref_pic](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/finished_electronics_bay.jpg)
 
 ## Teensy 4.1 pin assignment table
 - [Teensy 4.1 pin assignments (ai generated from code)](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/pin_assignment.png)
+![pinout](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/pin_assignment.png)
 
 ## Motor Driver Boards
 - The headers on the motor drivers are soldered on the top (upside-down) so I could see the silkscreen, so pay attention to the orientation especially if you have different versions.
@@ -22,6 +24,7 @@
 - The first 2 motor drivers are installed on one protoboard to leave room for a 10p XH connector for running the analog input wires from the faders to the teensy to help with installation.
 - The board that only gets 2 motor drivers will be used for analog thru. At the bottom solder in 2 10pin XH connectors, make sure they are on the same side of the protoboard. this will make wiring much cleaner and easier. One side will route directly to the analog in pins of the teensy and the other to the touch pins on the faders.
 - [Motor Drivers diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/evofaderwing_motor_wiring.png)
+![motor_diagram](- [Motor Drivers diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/evofaderwing_motor_wiring.png))
 
 ## Encoder I2c Slave Boards
 - Keep the serial Rx and TX pins available for uploading firmware and serial debugging just in case.
@@ -29,11 +32,13 @@
 - You can place power connectors anywhere on the rail you like.
 - If you experience issues with I2c you may want to connect another GND from the problem mcu directly to the I2c hub (everything will share a reference ground but more is better than too few.
 - [Encoder I2c Slaves diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/evofaderwing_encoder_slave_wiring.png)
+![encoder_diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/evofaderwing_encoder_slave_wiring.png)
 
 ## Keyboard I2c slave and Touch sensor (MPR121) Board
 - Same as the other builds some of the connectors and wire will be close together so plan it out before soldering everything.
 - I've had good luck with the touch sensor and it will recalibrate if needed but try to keep the touch sense wires from running close to the motors if you can, but again I have yet to have an issue with touch sensing.
 - [Keyboard I2c slave and Touch Sensor diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/evofaderwing_keyboard_touch_wiring.png)
+![key_touch_diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/evofaderwing_keyboard_touch_wiring.png)
 
 ## Keyboard Matrix key plates
 - There are many online resources for building a custom keyboard that will help you through the process
