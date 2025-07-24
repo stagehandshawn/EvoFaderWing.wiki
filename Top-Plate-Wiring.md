@@ -35,7 +35,7 @@
 
 
 ### Encoder Wiring
-[Encoder slave wiring diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/evofaderwing_encoder_slave_wiring.png)
+[Encoder slave wiring diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/evofaderwing_encoder_slave_wiring.png)
 
 - Starting from the top right of the Top Plate we will wire each 2 pins of the encoder data lines. all encoder wiring should exit the left of the Top Plate so when turned over they are just above the encoder slaves.
 
@@ -46,7 +46,7 @@
 - You are going to measure out each run from the encoder pin to the end of the encoder mount and then add the desired extra service length to the wire.
 - Solder the wire onto the pin and add heat shrink if you want.
 
-> Tip: Use as many different colors as you can and keep track of the current XH connector you are wiring for, once you have the number of wires to complete a connector, clean the wires up and cut them all at once nice and flush then crimp and add connector, use a sharpie to label the connector. Use the [Encoder slave wiring diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/evofaderwing_encoder_slave_wiring.png) for refrence.
+> Tip: Use as many different colors as you can and keep track of the current XH connector you are wiring for, once you have the number of wires to complete a connector, clean the wires up and cut them all at once nice and flush then crimp and add connector, use a sharpie to label the connector. Use the [Encoder slave wiring diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/evofaderwing_encoder_slave_wiring.png) for refrence.
 
 ![encoder_top_plate_all](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/top_plate/top_plate_all.jpg)
 
@@ -56,7 +56,7 @@
 ## Key plates 
 - There are 3 separate key plates, Top, Middle, and Bottom.  
 - You can hardwire them all together without connectors if you want but having connectors makes installation and changes much easier.  
-- Refer to the [Keyplate Wiring Diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/evofaderwing_keyboard_matrix_wring.png) diagram for wiring in key switches.  
+- Refer to the [Keyplate Wiring Diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/evofaderwing_keyboard_matrix_wring.png) diagram for wiring in key switches.  
 
 - Completed Top and Middle Key Plates
 ![keyplate_top](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/keyplate_images/key_plates_top_middle.jpeg)
@@ -91,9 +91,6 @@
 - Use enough wire so that you will be able to crimp your connectors and tuck them back the fader motors to keep them out of the way
 ![led_tucked](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/led_images/led_connectors_tuckedin.jpg)
 
-- ⚠️ WARNING - Add e-tape over the solder connections after placing them so they do not short on the fader bodies, heatshrink is too bulky here, the e-tape will hold them in place while you screw the faders into the body as well
-![led_placed](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/led_images/led_strip_placed.jpg)
-
 
 #### LED Power and data input
 -  The first pixel starts at the top of Fader 1, which is the top right location looking from the back.
@@ -102,9 +99,14 @@
 - I used power injection on the last led strip to keep from any voltage drop causing colors to not mix well, I believe this is overkill especially with 12v LEDS but there are a lot of solder joints and places for voltage drop to take place so better to just inject power at the end
 ![led_input](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/led_images/led_power_injection.jpg)
 
+#### LED Placment
+- ⚠️ WARNING - Add e-tape over the solder connections after placing them so they do not short on the fader bodies, heatshrink is too bulky here, the e-tape will hold them in place while you screw the faders into the body as well
+![led_placed](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/led_images/led_strip_placed.jpg)
+
+
 ## Faders
 ### Fader power and ground rails
-- Refer to the [Fader Wiring Diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/fader_MF60T_pinout.png) for the pinout.
+- Refer to the [Fader Wiring Diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/fader_MF60T_pinout.png) for the pinout.
 - Remove plastic clip that is surrounding the fader pins.
 - You will bend the Faders 3.3v power pins down, and the GND pins up, this will allow you to solder the non insulated copper wire to each pin.
   - Remember to use heat shrink between each solder joint to keep from shorting anything to the power or ground.
@@ -112,9 +114,9 @@
 ![fader_rail](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/fader_images/fader_power_rail.jpeg)
 
 ### Fader Touch and Analog read pins
-- Refer to the [Fader Wiring Diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/fader_MF60T_pinout.png) for the pinout.
+- Refer to the [Fader Wiring Diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/fader_MF60T_pinout.png) for the pinout.
    - I suggest starting with one jst-xh connector at a time, and completing it, crimping the female pins and inserting them into the connector before moving to the next one, use a sharpie to keep track of which is which as you go.
-   - When crimping the wires you should be pulling them tight enough they are all the same length and cutting the ends off at the shortest wire run so your wires can be properly cleaned.
+   - Before crimping the wires you should be pulling them tight enough they are all the same length and cutting the ends off at the shortest wire run so your wires can be properly cleaned.
 
 #### Touch pins
 - Touch pin wires need to run from each faders touch pin to the left of the top plate (looking from the back) so that it will line up with the touch sensor board.
