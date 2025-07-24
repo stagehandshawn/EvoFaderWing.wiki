@@ -1,5 +1,3 @@
-# Assembly
-
 > If you've made it to this point then good on ya, that was a lot of soldering and a lot of crimping.
 
 ### Order of assembly
