@@ -7,6 +7,8 @@ This is a work in progress, I will be working on a build guide as I have time.
 
 ## [[Wiring Diagrams]]
 
+## [[Top Plate Wiring]]
+
 ## [[Assembly]]
 
 ## Some caution to beginners that want to build this before full instructions are avaliabe
