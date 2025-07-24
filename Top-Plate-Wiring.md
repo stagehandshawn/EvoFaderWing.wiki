@@ -81,14 +81,18 @@
 ![led_strips](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/led_images/led_strips.jpg)
    - We will be adding 3 pin connectors between each strip (this is time consuming and a lot of crimps but I could not get the strips to behave while soldered together directly)
 - If you have not solder led strips before I suggest looking up best practices on youtube or practicing on some other larger strips, these strips are very small and can be difficult but these tips should help:
-    - Use tape or puddy to hold the strip to your working surface led side up
-    - Add a small amount of flux on the pad and heat the pad while touching your solder to both the pad and iron at the same time
     - Use the smallest tip you can that still has enough thermal mass to quickly heat the pad and solder
     - Use leaded solder for an easier time soldering
     - Use thin solder wire (.4mm - .6mm)
+
+- Use tape or puddy to hold the strip to your working surface led side up first (data) then flip and solder the bottom (12v, gnd)
+  - Add a small amount of flux on the pad and heat the pad while touching your solder to both the pad and iron at the same time
+  - Once the pad is tinned then you should tin the wire (the wire should be stripped about the same length as the pad)
+  - Hold the wire flat on your working surface touching the pad and just touch the iron tip quickly and you should have a good bond
+
 - Be careful to keep the wire inside the profile of the LED strip so it will fit into the channel
 
-- Use enough wire so that you will be able to crimp your connectors and tuck them back the fader motors to keep them out of the way
+- Use enough wire so that you will be able to crimp your connectors and tuck them behind the fader motors to keep them out of the way
 ![led_tucked](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/led_images/led_connectors_tuckedin.jpg)
 
 
