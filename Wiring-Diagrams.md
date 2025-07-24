@@ -54,6 +54,7 @@
 ![motor_diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/evofaderwing_motor_wiring.png)
 
 ## Encoder I2c Slave Boards
+### Required Firmware Repository: [EvoFaderWing_encoder_i2c](https://github.com/stagehandshawn/EvoFaderWing_encoder_i2c)
 - Keep the serial Rx and TX pins available for uploading firmware and serial debugging just in case.
 - You may want to use 90 degree dupont connections for top I2c pins (A4, A5).
 - You can place power connectors anywhere on the rail you like.
@@ -67,6 +68,7 @@
 ![encoder_diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/evofaderwing_encoder_slave_wiring.png)
 
 ## Keyboard I2c slave and Touch sensor (MPR121) Board
+### Required Firmware Repository: [EvoFaderWing_keyboard_i2c](https://github.com/stagehandshawn/EvoFaderWing_keyboard_i2c)
 - Same as the other builds some of the connectors and wire will be close together so plan it out before soldering everything.
 - I've had good luck with the touch sensor and it will recalibrate if needed but try to keep the touch sense wires from running close to the motors if you can, but again I have yet to have an issue with touch sensing.
 
