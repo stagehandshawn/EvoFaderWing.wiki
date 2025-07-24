@@ -14,8 +14,31 @@
 ![ref_pic](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/finished_electronics_bay.jpg)
 
 ## Teensy 4.1 pin assignment table
-- [Teensy 4.1 pin assignments (ai generated from code)](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/pin_assignment.png)
-![pinout](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/pin_assignment.png)
+
+### Fader Pin Assignments
+
+| Fader | Analog Input (Position Sensor) | PWM Output (Motor Speed) | Direction Pin 1 (H-Bridge) | Direction Pin 2 (H-Bridge) |
+|-------|--------------------------------|--------------------------|----------------------------|----------------------------|
+| Fader 0 | 14 | 0 | 26 | 27 |
+| Fader 1 | 15 | 1 | 28 | 29 |
+| Fader 2 | 16 | 2 | 30 | 31 |
+| Fader 3 | 17 | 3 | 32 | 33 |
+| Fader 4 | 20 | 4 | 34 | 35 |
+| Fader 5 | 21 | 5 | 36 | 37 |
+| Fader 6 | 22 | 6 | 38 | 39 |
+| Fader 7 | 23 | 7 | 40 | 41 |
+| Fader 8 | 24 | 8 | 10 | 11 |
+| Fader 9 | 25 | 9 | 51 (back of board) | 52 (back of board) |
+
+### Additional Components
+
+| Component | Pin Number | Function |
+|-----------|------------|----------|
+| NeoPixel | 12 | LED Strip Data |
+| Touch Interrupt | 13 | Interrupt Pin |
+
+
+- [Teensy 4.1 pin assignments Image](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/pin_assignment.png)
 
 ## Motor Driver Boards
 - The headers on the motor drivers are soldered on the top (upside-down) so I could see the silkscreen, so pay attention to the orientation especially if you have different versions.
