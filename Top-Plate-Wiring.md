@@ -87,7 +87,7 @@
     - Use leaded solder for an easier time soldering
     - Use thin solder wire (.4mm - .6mm)
 - Be careful to keep the wire inside the profile of the LED strip so it will fit into the channel
-- WARNING - Add e-tape over the solder connections so they do not short on the fader bodies, heatshrink is too bulky here
+- ⚠️ WARNING - Add e-tape over the solder connections so they do not short on the fader bodies, heatshrink is too bulky here
 ![led_placed](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/led_images/led_strip_placed.jpg)
 
 - Use enough wire so that you will be able to crimp your connectors and tuck them back the fader motors to keep them out of the way
