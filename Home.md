@@ -18,7 +18,7 @@
       </blockquote>
     </td>
     <td width="30%" align="right" valign="top">
-      <img src="https://raw.githubusercontent.com/stagehandshawn/EvoFaderWing/main/docs/gallery/faderwing_left_front.png" alt="faderwing" width="350">
+      <img src="https://raw.githubusercontent.com/stagehandshawn/EvoFaderWing/main/docs/gallery/faderwing_top1.png" alt="faderwing" width="350">
     </td>
   </tr>
 </table>
