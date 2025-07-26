@@ -1,15 +1,35 @@
 # Welcome to the EvoFaderWing wiki!
 
-This is a work in progress, I will be working on a build guide as I have time.
+<table width="100%">
+  <tr>
+    <td width="70%">
+      <table width="100%">
+        <tr>
+          <td align="left">
+            <strong>Author:</strong> ShawnR
+          </td>
+          <td align="right">
+            <strong>Contact:</strong> <a href="mailto:stagehandshawn@gmail.com">stagehandshawn@gmail.com</a>
+          </td>
+        </tr>
+      </table>
+<br><blockquote>
+        <strong>Note:</strong> This Guide is a work in progress but EvoFaderWing is fully functional. I continue to work on the repo as time permits.
+      </blockquote>
+    </td>
+    <td width="30%" align="right" valign="top">
+      <img src="https://raw.githubusercontent.com/stagehandshawn/EvoFaderWing/main/docs/gallery/faderwing_left_front.png" alt="faderwing" width="350">
+    </td>
+  </tr>
+</table>
 
 
-## [[Bill of materials]]
+- ### [[Bill of materials]]
+- ### [[Wiring Diagrams]]
+- ### [[Top Plate Wiring]]
+- ### [[Assembly]]
 
-## [[Wiring Diagrams]]
-
-## [[Top Plate Wiring]]
-
-## [[Assembly]]
+---
 
 ## Some caution to beginners that want to build this before full instructions are avaliabe
   - When the teensy 4.1 is powered externally and you want to plug in the usbc for serial output and uploading **you MUST NOT connect the power (vcc) connection on the usbc breakout board**. This can/will back-feed the usb and you will not have a good time. Common GND is critical though.
