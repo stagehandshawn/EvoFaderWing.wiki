@@ -14,7 +14,14 @@
 [Reference picture of my build](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/finished_electronics_bay.jpg)
 ![ref_pic](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/finished_electronics_bay.jpg)
 
-## Teensy 4.1 pin assignment table
+## Teensy 4.1 Wiring
+- The Teensy 4.1 wiring uses a Breakout board, this make wiring very easy.
+- The wire runs from the prototype boards can be completed after all prototype boards have been populated.
+- I suggest using ferrules for a nice connection but they are not required.
+- Following the below wiring diagram below run each pins wire from the prototype baord to the matching pin on the Teensy 4.1 breakout board.
+- There are 2 pins 51, and 52 that are located on the back of the Teensy, these will need to be soldered on and I suggest crimping on a jst-sm connector so you can easily remove the Teensy if needed.
+
+### Teensy 4.1 pin assignment table
 
 ### Fader Pin Assignments
 
