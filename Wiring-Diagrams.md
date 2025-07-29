@@ -2,6 +2,7 @@
 
 ## Considerations before you begin
 
+- MCUs are soldered directly to the prototype boards, this is not best practice as you can not remove them if you need to replace them, but I did this in the interest of saving vertical space.
 - Test fit all components before soldering.
 - Make sure you don't cover the screw holes on the prototype boards when soldering on your components.
 - Some of the boards will not have the same number of pin holes available on either side of the mcu/motor driver, in this case pre place the XH connectors first and see what works best for you.
@@ -55,6 +56,8 @@
 
 ## Encoder I2c Slave Boards
 ### Required Firmware Repository: [EvoFaderWing_encoder_i2c](https://github.com/stagehandshawn/EvoFaderWing_encoder_i2c)
+- You will need 4 total ProMinis for the Encoders, so you will create 2 total of these prototype boards.
+- In the Encoder Slave repo Releases you will find 4 compiled firmwares (encoders 1-5, 6-10, 11-15, 16-20)
 - Keep the serial Rx and TX pins available for uploading firmware and serial debugging just in case.
 - You may want to use 90 degree dupont connections for top I2c pins (A4, A5).
 - You can place power connectors anywhere on the rail you like.
@@ -83,14 +86,17 @@
 
 ## Keyboard Matrix key plates
 - There are many online resources for building a custom keyboard that will help you through the process
-- I wired my key plates so that they would not be permanently attached using JST-SM connectors, this helps for installation but is not necessary if you plan out wire lengths carefully.
+- I wired my key plates using JST-SM connectors so that they would not be permanently attached to each other, this helps for installation but is not necessary if you plan out wire lengths carefully.
 - When working with the bottom key plate you will be using bare copper that crosses paths so make sure to use heat shrink.
 - The bare copper makes for a great place to zip tie wires off.
 - I suggest using smaller gauge wire as it adds up quickly and you will end of with quite the bundle, especially if you use silicone insulated wire.
 - [Keyboard Matrix (key plates) diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/evofaderwing_keyboard_matrix_wring.png)
 ![matrix](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/evofaderwing_keyboard_matrix_wring.png)
+- Completed Matrix
+![completematrix](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/keyplate_images/all_keyplates.jpeg)
 
 ## Faders MF60T
+> If using 5v system you will wire the 3.3v and GND "bus bars" to an open 3v3 and GND pin on the Teensy 4.1 use a jst-sm connector for easier installation, I used a 2pin jst-sm connector connected to Teensy 3v3 and GND pins (GND can connect to any GND connection). also you can wire it directly to the I2c hub if you wish.
 - You can and I suggest you remove the plastic cover over the 4 pins opposite the motor.
 - Its a lot easier to bend the GND pin one direction and the 3.3v pin the other so you can use the solid copper non insulated wire to create a bus bar the same as you will for the keyboard matrix.
 - Use heat shrink on any exposed copper.
@@ -105,7 +111,9 @@
 > I have made power changes, the teensy can run using 3.3v into the 3v3 rails but this is a non standard way of powering it, I recommend sending 5v to VIN
 
 
-I have added a second DC-to-DC (12v to 5v) converter located at the top center to power the teensy using its VIN pin which requires 5v. If you power the teensy with 3.3v from the 3v3 pins then you will not be able to use USB HID (new features coming soon with HID). I have not modeled stand offs to mount this yet and may switch over to a full 5v power system and use only 3.3v for logic.
+I have added a second DC-to-DC (12v to 5v) converter located at the top center to power the teensy using its VIN pin which requires 5v. If you power the teensy with 3.3v from the 3v3 pins then you will not be able to use USB HID (see note below). I have not modeled stand offs to mount this yet and may switch over to a full 5v power system and use only 3.3v for logic.
+
+> USB HID is a new feature where you can send native usb keystrokes instead of OSC commands for the executors, using USB you can now store, edit, move, etc. using the hardware keys, before when using OSC you could only execute the action of the key, I highly recommend using USB for the Exec keys, you can find this setting in the OSC Settings page.
 
 ## ⚠️ IMPORTANT WARNINGS
 
@@ -137,6 +145,8 @@ Also to get accurate reading of the faders position you will need to connect the
 
 # I2c Hub
 **No diagram needed for I2c**
+> You may want to add a Pullup resistor to both SDA and SCL pins(18,19) for the I2c bus, the Teensy has internal pullups but for piece of mind adding a 4.7kohm resistor can help with stability. This is easy with the Teensy 4.1 breakout board, there are 2 extra pin headers for each pin, you can take the resistor and connect 3.3v to the pins directly, see the completed build for reference, you will see the resistors on the top right of the breakout board.
+
 - All I2c device wiring is ran together in parallel.
 - The I2c hub can be placed in a central location, I used VHB tape to attach it next to the OLED mount, I was not sure which HUB I was going to use so I did not model stand offs for this board.
 - The I2c hub will be fed from the Teensy from Pins 18(SDA), 19(SCL), 3v3, and GND.
