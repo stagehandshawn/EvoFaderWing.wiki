@@ -20,16 +20,16 @@
 
 | Fader | Analog Input (Position Sensor) | PWM Output (Motor Speed) | Direction Pin 1 (H-Bridge) | Direction Pin 2 (H-Bridge) |
 |-------|--------------------------------|--------------------------|----------------------------|----------------------------|
-| Fader 0 | 14 | 0 | 26 | 27 |
-| Fader 1 | 15 | 1 | 28 | 29 |
-| Fader 2 | 16 | 2 | 30 | 31 |
-| Fader 3 | 17 | 3 | 32 | 33 |
-| Fader 4 | 20 | 4 | 34 | 35 |
-| Fader 5 | 21 | 5 | 36 | 37 |
-| Fader 6 | 22 | 6 | 38 | 39 |
-| Fader 7 | 23 | 7 | 40 | 41 |
-| Fader 8 | 24 | 8 | 10 | 11 |
-| Fader 9 | 25 | 9 | 51 (back of board) | 52 (back of board) |
+| Fader 1 | 14 | 0 | 26 | 27 |
+| Fader 2 | 15 | 1 | 28 | 29 |
+| Fader 3 | 16 | 2 | 30 | 31 |
+| Fader 4 | 17 | 3 | 32 | 33 |
+| Fader 5 | 20 | 4 | 34 | 35 |
+| Fader 6 | 21 | 5 | 36 | 37 |
+| Fader 7 | 22 | 6 | 38 | 39 |
+| Fader 8 | 23 | 7 | 40 | 41 |
+| Fader 9 | 24 | 8 | 10 | 11 |
+| Fader 10| 25 | 9 | 51 (back of board) | 52 (back of board) |
 
 ### Additional Components
 
@@ -47,6 +47,7 @@
 - JST-XH connectors match the standard PCB pin spacing, but when two are placed side by side, the center pin between them becomes inaccessible.
 - The first 2 motor drivers are installed on one protoboard to leave room for a 10p XH connector for running the analog input wires from the faders to the teensy to help with installation.
 - The board that only gets 2 motor drivers will be used for analog thru. At the bottom solder in 2 10pin XH connectors, make sure they are on the same side of the protoboard. this will make wiring much cleaner and easier. One side will route directly to the analog in pins of the teensy and the other to the touch pins on the faders.
+- The direction pins for Fader 10 are located on the back of the Teensy 4.1, you will need to solder these connections, you may want to crimp a jst-sm connector to the end of the wire leads coming off of the Teensy so you can remove the Teensy if needed
 
 > 5v Notice:
 >> You can run a 5v system if you replace the 3.3v input on the motor driver with 5v (double check your version is 5v tolerant!)
