@@ -125,7 +125,7 @@ I have added a second DC-to-DC (12v to 5v) converter located at the top center t
 
 ## ⚠️ IMPORTANT WARNINGS
 
-**If using 5v power to power the teensy you must make sure you do not connect the teensy 3.3v pins to any other power source.** Those pins should only be used to power the OLED screen and not be connected to the power source on any of the other boards. 
+**If using 5v power to power the teensy you must make sure you do not connect the teensy 3.3v pins to any other power source.** Those pins should only be used to power the OLED screen and Mpr121 touch sensor and not be connected to the power source on any of the other boards. 
 
 Also to get accurate reading of the faders position you will need to connect the faders 3.3v power to the teensy 3v3 pins, as the teensy will use this as a reference when doing analog reads.
 
