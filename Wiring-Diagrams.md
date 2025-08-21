@@ -53,7 +53,7 @@
 - Pay attention to the pins as the A and B inputs are not in the same order.
 - JST-XH connectors match the standard PCB pin spacing, but when two are placed side by side, the center pin between them becomes inaccessible.
 - The first 2 motor drivers are installed on one protoboard to leave room for a 10p XH connector for running the analog input wires from the faders to the teensy to help with installation.
-- The board that only gets 2 motor drivers will be used for analog thru. At the bottom solder in 2 10pin XH connectors, make sure they are on the same side of the protoboard. this will make wiring much cleaner and easier. One side will route directly to the analog in pins of the teensy and the other to the touch pins on the faders.
+- The board that only gets 2 motor drivers will be used for analog thru. At the bottom solder in 2 10pin XH connectors, make sure they are on the same side of the protoboard. this will make wiring much cleaner and easier. One side will route directly to the analog in pins of the teensy and the other to the fader analog pins. 
 - The direction pins for Fader 10 are located on the back of the Teensy 4.1, you will need to solder these connections, you may want to crimp a jst-sm connector to the end of the wire leads coming off of the Teensy so you can remove the Teensy if needed
 
 > 5v Notice:
