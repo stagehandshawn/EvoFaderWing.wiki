@@ -97,7 +97,7 @@
 
 
 #### LED Power and data input
--  The first pixel starts at the top of Fader 1, which is the top right location looking from the back.
+-  The first pixel starts at the top of Fader 1, which is the top right location looking from the back. Keep track of the data direction especially when crimping on connectors, the signal flows in one direction only. The led strips are marked with an arrow showing the direction. 
 ![led_input](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/led_images/led_power_data_in2.jpg)
 
 - I used power injection on the last led strip to keep from any voltage drop causing colors to not mix well, I believe this is overkill especially with 12v LEDS but there are a lot of solder joints and places for voltage drop to take place so better to just inject power at the end
