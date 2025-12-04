@@ -24,9 +24,9 @@
   - [Amazon Link](https://www.amazon.com/dp/B0CBLTFDZ3)
 - **Touch Sensor MPR121**
   - [Amazon Link](https://www.amazon.com/dp/B0DPFZ6TQV)
-- **Motor Faders MF60T 5pk x2**  
+- **Motor Faders MF60T 5pk x2 UPDATED: ALPS RS60N11M9AOF (these are the same faders but with t handle that fit the capacitive Touch knobs! There are preferred but at build time I had the mf60t**  
   - [Amazon Link](https://www.amazon.com/dp/B01DT827IC)
-- **Fader knobs - Conductive - Cliff CP343612 - I really like these fader knobs they work well with the touch sensor and look better than the X32 knobs, these are the only ones I have found that work well, all of the ones I have got from Aliexpress have not been touch capable even the ones that say they are. I have added a Cad model for an insert to make them fit the faders.**  
+- **Fader knobs - Conductive - Cliff CP343612 - I really like these fader knobs they work well with the touch sensor and look better than the X32 knobs, these are the only ones I have found that work well, all of the ones I have got from Aliexpress have not been touch capable even the ones that say they are. I have added a Cad model for an insert to make them fit the faders. If you use the ALPS RS60N11M9AOF these should fit fine without modification**  
   - [Digikey Link](https://www.digikey.com/en/products/detail/cliff-electronic-components-ltd/CP343612/22032797)
 - **Prototype Boards**  
   - [ElectroCookie](https://www.amazon.com/dp/B07ZYNWJ1S)
