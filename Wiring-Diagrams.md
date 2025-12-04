@@ -139,7 +139,7 @@ Also to get accurate reading of the faders position you will need to connect the
 - Motor power is 12v (the fader motors are rated for 10v, but the motors run at a reduced PWM and handle it well).  
 - I used a 7x3cm prototype board for housing the power distribution, the center stand-offs fit this boards but you'll have to hone out the holes in the board as they are made for m2 screws.  
 - I used 3 22 awg wires each for 12v and gnd just to be sure, but it's overkill.  
-- This is a tough soldering job for as many connectors as we have here but you may want to just route the 12v to one of the motor driver rails and jump out to the next one, same goes for the 12v LEDs. The same can be done for the 3.3v. I like the central location for power but it is not necessary.  
+- This is a tough soldering job for as many connectors as we have here but you may want to just route the 12v to one of the motor driver rails and jump out to the next one, same goes for the 12v LEDs. The same can be done for the 3.3v. I like the central location for power but it is not strictly necessary although a star topology is the best way to route your gnd and 3.3v(or 5v) connections, this can help with EMI.
 - I highly recommend a fuse, 2a has been working fine at the default led brightness (default levels set at 5 and touch at 40, they get way way too bright) and the short bursts the fader motors need.  
 
 ** **
