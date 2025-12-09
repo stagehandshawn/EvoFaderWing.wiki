@@ -153,7 +153,7 @@ Also to get accurate reading of the faders position you will need to connect the
 
 # I2c Hub
 **No diagram needed for I2c**
-> You may want to add a Pullup resistor to both SDA and SCL pins(18,19) for the I2c bus, the Teensy has internal pullups but for piece of mind adding a 4.7kohm resistor can help with stability. This is easy with the Teensy 4.1 breakout board, there are 2 extra pin headers for each pin, you can take the resistor and connect 3.3v to the pins directly, see the completed build for reference, you will see the resistors on the top right of the breakout board.
+> You may want to add a Pullup resistor to both SDA and SCL pins(18,19) for the I2c bus, the Teensy has internal pullups but for piece of mind adding a 4.7kohm resistor can help with stability. This is easy with the Teensy 4.1 breakout board, there are 2 extra pin headers for each pin, you can take the resistor and connect 3.3v to the pins directly (the resistor is between 3.3v and sda and scl one resistor for each) , see the completed build for reference, you will see the resistors on the top right of the breakout board.
 
 - All I2c device wiring is ran together in parallel.
 - The I2c hub can be placed in a central location, I used VHB tape to attach it next to the OLED mount, I was not sure which HUB I was going to use so I did not model stand offs for this board.
