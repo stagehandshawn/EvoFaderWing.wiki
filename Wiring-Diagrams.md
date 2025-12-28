@@ -34,7 +34,7 @@
 | Fader 5 | 20 | 4 | 34 | 35 |
 | Fader 6 | 21 | 5 | 36 | 37 |
 | Fader 7 | 22 | 6 | 38 | 39 |
-| Fader 8 | 23 | 7 | 40 | 41 |
+| Fader 8 | 23 | 7 | 40 | 41(v0.3) 13(v0.3.1+) |
 | Fader 9 | 24 | 8 | 10 | 11 |
 | Fader 10| 25 | 9 | 51 (back of board) | 52 (back of board) |
 
@@ -42,8 +42,9 @@
 
 | Component | Pin Number | Function |
 |-----------|------------|----------|
-| NeoPixel | 12 | LED Strip Data |
-| Touch Interrupt | 13 | Interrupt Pin |
+| Fader Pixels | 12 | LED Strip Data |
+| Executor Pixels | 53 (back of board) | LED Strip Data |
+| Touch Interrupt | 13(v0.3) 41(v0.3.1+) | Interrupt Pin |
 
 
 - [Teensy 4.1 pin assignments Image](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/pin_assignment.png)
