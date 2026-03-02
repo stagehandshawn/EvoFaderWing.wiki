@@ -110,6 +110,10 @@
 
 ## Faders
 ### Fader power and ground rails
+> [!NOTE]
+> When wiring from the back the fader order will be reversed.
+> The left most fader will be fader 10, and the right most fader will be fader 1.
+
 - Refer to the [Fader Wiring Diagram](https://github.com/stagehandshawn/EvoFaderWing/blob/main/docs/images/fader_MF60T_pinout.png) for the pinout.
 - Remove plastic clip that is surrounding the fader pins.
 - You will bend the Faders 3.3v power pins down, and the GND pins up, this will allow you to solder the non insulated copper wire to each pin.
