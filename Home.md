@@ -48,9 +48,9 @@ I am not responsible for any damage that may occur from incorrect wiring.
  - Like the Teensy you will need to press the bootloader button before uploading the firmware, the timing with the Pro Mini is a bit tricker though, you may need to try a few times to get the timing right for the upload to take.
 
 ## Debugging
-  - Serial debugging is available by uncommenting `-DDEBUG` in the `platformio.ini`, serial debug is slow and it will cause jitter in the fader movement, the debug output will display on the OLED but it is near impossible to read, and is mainly there to report current IP.
+  - Serial debugging is available and can be enabled in the web gui, there are several debug channels you can select for more granular output, serial debug is slow and it can cause jitter in the fader movement. 
   - Use a serial monitor for verbose output processing/setup of systems.
-  - Not all debug output is enabled extremely verbose outputs have been commented out but are still available.
+  - Not all debug output is enabled extremely verbose outputs have been commented out but are still available if you uncomment them and compile.
   - If you have issues with saved settings in the EEPROM you can just modify the `*_EEPROM_SIGNATURE` in `EEPROM.h` and it will not read from EEPROM for those specified settings until defaults are saved.
 
 ## Network defaults
@@ -63,4 +63,4 @@ I am not responsible for any damage that may occur from incorrect wiring.
   - Fader PWM and fader precision can be changed from Fader Settings.
   - Fader calibration is important as not all will report the same Max and Min values, if fader calibration is not complete it will default to full range, it is important to calibrate faders, and recalibrate after any changes.
   - Touch calibration will reset on boot up and during fader calibration, do not touch faders when calibrating, the current default settings have worked well for me.
-  - The stats page can be useful when wanting to know if your faders are working/wired correctly it will display current, scaled, max and min values.
+  - The stats page can be useful when wanting to know if your faders are working/wired correctly it will display current, scaled, max and min values. It will also report any faders that have been disabled from repeatedly failing to reach their setpoint, you can enable them again from this page. 
