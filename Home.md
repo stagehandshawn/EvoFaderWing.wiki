@@ -40,7 +40,7 @@ I am not responsible for any damage that may occur from incorrect wiring.
 ## Uploading to Teensy
  - To upload a release to the Teensy 4.1 you will need the [Teensy Loader](https://www.pjrc.com/teensy/loader.html) program 
  - You will need to press the bootloader button to get into the halfkey bootloader to upload the firmware.
-    - Note: once the EvoFaderWing firmware is uploaded you can use the `teensy_auto_upload.py` script to upload compiled binaries to the Teensy without pressing the bootloader button.
+    - Note: once the EvoFaderWing firmware is uploaded you can use the `teensy_auto_upload.py` script to upload compiled binaries to the Teensy without pressing the bootloader button. This is currently only tested on MacOS, there will be a portable version uploaded in the future that will work on windows and I have plans for a platform agnostic version as well, for now if you need assistance open a discussion and I will try to get it released sooner. This script is not required but makes updates a breeze. 
  - [Full instructions on the Teensy can be found here](https://www.pjrc.com/teensy/first_use.html)
 
 ## Uploading to Pro Mini ATMega328p 3.3v 8Mhz
