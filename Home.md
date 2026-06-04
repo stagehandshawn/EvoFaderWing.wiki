@@ -48,7 +48,7 @@ I am not responsible for any damage that may occur from incorrect wiring.
  - Like the Teensy you will need to press the bootloader button before uploading the firmware, the timing with the Pro Mini is a bit tricker though, you may need to try a few times to get the timing right for the upload to take.
 
 ## Debugging
-  - Serial debugging is available and can be enabled in the web gui, there are several debug channels you can select for more granular output, serial debug is slow and it can cause jitter in the fader movement. 
+  - Serial debugging is available and can be enabled in the web gui, there are several debug channels you can select for more granular output, serial debug is slow and should be disabled unless actively debugging issues you may have. 
   - Use a serial monitor for verbose output processing/setup of systems.
   - Not all debug output is enabled extremely verbose outputs have been commented out but are still available if you uncomment them and compile.
   - If you have issues with saved settings in the EEPROM you can just modify the `*_EEPROM_SIGNATURE` in `EEPROM.h` and it will not read from EEPROM for those specified settings until defaults are saved.
